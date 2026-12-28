@@ -1,0 +1,183 @@
+/* Gastos y pagos */
+[hidden] {
+  display: none !important;
+}
+.items {
+  border: 1px solid var(--li);
+  border-radius: 8px;
+  padding: 12px;
+}
+.items legend {
+  padding: 0 6px;
+}
+.it {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 12px;
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--li);
+}
+.it.cp {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+.it label {
+  font-size: 15px;
+  font-weight: 600;
+}
+.it .desc,
+.it .spec {
+  grid-column: 1/-1;
+}
+.it input {
+  display: block;
+  width: 100%;
+  min-height: 46px;
+  border: 1px solid #8b9aa7;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 16px;
+  font-weight: 400;
+  background: #fff;
+}
+.quita {
+  grid-column: 1/-1;
+  justify-self: end;
+  min-height: 40px;
+  border: 0;
+  background: none;
+  color: #9b1c1c;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.qr {
+  display: block;
+  width: min(300px, 100%);
+  max-height: 380px;
+  object-fit: contain;
+  background: var(--fo);
+  margin: auto;
+}
+.qrm {
+  display: block;
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  background: var(--fo);
+}
+.cen {
+  text-align: center;
+  max-width: none;
+}
+.pago {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+.pago ol {
+  padding-left: 20px;
+  margin: 8px 0;
+}
+.monto {
+  font:
+    700 30px/1.1 "Barlow Semi Condensed",
+    Barlow,
+    sans-serif;
+  color: var(--az);
+  margin: 0;
+}
+.grupo {
+  border-bottom: 3px solid var(--li);
+  padding-bottom: 12px;
+  margin-bottom: 18px;
+}
+.gcab {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  align-items: center;
+}
+.gcab > div {
+  flex: 1 1 180px;
+}
+.gcab small {
+  display: block;
+}
+.qrs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 18px;
+}
+.qrs button:has(img),
+.miqr button {
+  border: 0;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+}
+.miqr {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin: 8px 0;
+}
+.det td {
+  padding: 7px 8px 7px 0;
+  font-size: 15px;
+}
+.det td + td {
+  white-space: nowrap;
+  text-align: right;
+}
+.cs.falta {
+  border-color: #f59a23;
+}
+.est3.dos2 {
+  grid-template-columns: 1fr 1fr;
+}
+.dos2 b {
+  display: block;
+  font:
+    700 23px/1.2 "Barlow Semi Condensed",
+    Barlow,
+    sans-serif;
+}
+a.enl {
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+}
+[data-n] {
+  position: relative;
+}
+[data-n]::after {
+  content: attr(data-n);
+  background: #f59a23;
+  color: #1d1503;
+  border-radius: 20px;
+  min-width: 24px;
+  padding: 1px 7px;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  margin-left: auto;
+}
+.ctab [data-n]::after {
+  position: absolute;
+  top: 5px;
+  left: 54%;
+  margin: 0;
+}
+@media (max-width: 600px) {
+  .pago {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .it.cp {
+    grid-template-columns: 1fr 1fr;
+  }
+  .it.cp .precio {
+    grid-column: 1/-1;
+  }
+}

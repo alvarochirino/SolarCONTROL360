@@ -1,0 +1,13 @@
+# Lo único que se envía a Expo para armar el APK es movil/ y compartido/.
+/*
+!/movil
+!/compartido
+**/node_modules
+.expo
+/movil/dist
+/movil/android
+/movil/ios
+/movil/test
+.env
+*.jks
+*.keystore

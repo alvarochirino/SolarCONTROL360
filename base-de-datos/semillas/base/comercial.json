@@ -1,0 +1,138 @@
+{
+  "alza": 7,
+  "bat_kwh": 5.12,
+  "cob": 90,
+  "com": 22,
+  "cuotas": 3,
+  "deg": 0.5,
+  "firma": 3500,
+  "fuente": "Lista HG Clean Energy (27/11/2026, precio por mayor) y partidas de las cotizaciones de 4, 6 y 12 paneles.",
+  "hsp": [
+    5.2,
+    5.1,
+    4.9,
+    4.6,
+    4.2,
+    4,
+    4.4,
+    5,
+    5.1,
+    5.4,
+    5.5,
+    5.4
+  ],
+  "hsp_fuente": "Referencial de Santa Cruz (calculo_gd.py). Reemplazar por PVGIS o NASA POWER del predio.",
+  "hsp_ok": false,
+  "id": "comercial",
+  "imp": 5,
+  "inversores": [
+    {
+      "f": 1,
+      "imax": 16,
+      "isc": 20,
+      "kw": 6,
+      "m": "HYX iPOWER on-grid 6 kW",
+      "mppt": 2,
+      "spm": 1,
+      "tipo": "On-grid",
+      "usd": 950,
+      "vdc": 600,
+      "vmax": 550,
+      "vmin": 80
+    },
+    {
+      "f": 1,
+      "kw": 3,
+      "m": "Inversor on-grid 3 kW",
+      "ref": true,
+      "tipo": "On-grid",
+      "usd": 450
+    },
+    {
+      "f": 1,
+      "kw": 6,
+      "m": "Híbrido GSB Eagle 6 kW 48 V",
+      "tipo": "Híbrido",
+      "usd": 625
+    },
+    {
+      "f": 1,
+      "kw": 10.2,
+      "m": "Híbrido Megasun 10,2 kW 48 V",
+      "tipo": "Híbrido",
+      "usd": 750
+    },
+    {
+      "f": 3,
+      "kw": 10,
+      "m": "Híbrido GSB Cougar 10 kW trifásico",
+      "tipo": "Híbrido",
+      "usd": 2500
+    },
+    {
+      "f": 3,
+      "kw": 15,
+      "m": "Híbrido GSB Cougar 15 kW trifásico",
+      "tipo": "Híbrido",
+      "usd": 2800
+    }
+  ],
+  "mar": 20,
+  "panel": {
+    "ancho": 1.134,
+    "imp": 13.41,
+    "isc": 14.2,
+    "kg": 28.5,
+    "largo": 2.384,
+    "m": "Panel GSB 590 W",
+    "vmp": 44,
+    "voc": 52.4,
+    "w": 590
+  },
+  "part": {
+    "ac": [
+      80,
+      1
+    ],
+    "cab": [
+      50,
+      9
+    ],
+    "dc": [
+      40,
+      45
+    ],
+    "est": [
+      20,
+      30
+    ],
+    "ing": [
+      280,
+      0
+    ],
+    "inst": [
+      100,
+      29
+    ],
+    "pt": [
+      65,
+      0
+    ],
+    "tra": [
+      30,
+      2.5
+    ],
+    "var": [
+      25,
+      0
+    ]
+  },
+  "pr": 77,
+  "tasas": 60,
+  "tax": 16,
+  "tc": 11.84,
+  "usd_bat": 1000,
+  "usd_kw": 150,
+  "usd_panel": 128,
+  "validez": 15
+}

@@ -1,0 +1,9 @@
+{
+  "name": "@sc360/compartido",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reglas de negocio puras: las usan el frontend, el backend y las pruebas",
+  "exports": { "./*.js": "./src/*.js" },
+  "scripts": { "test": "node --test test/*.test.js" }
+}

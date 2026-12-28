@@ -1,0 +1,211 @@
+{
+  "en": "2026-12-24T13:00:00.000Z",
+  "empresa": "ARQPLAN SOLAR",
+  "telefono": "",
+  "proyectos": [
+    {
+      "id": "Pdemo1my07clrf",
+      "codigo": "SC-DEMO-001",
+      "cliente": "Familia Rojas (demo)",
+      "direccion": "Calle de ejemplo 12, zona Equipetrol",
+      "kwp": 5.5,
+      "tipo": "On-grid",
+      "inicio": "2026-12-21",
+      "fin": "2027-01-02",
+      "supervisor": "Marcelo Demo",
+      "estado": "Instalación en ejecución",
+      "avance": 40,
+      "hitos": [
+        {
+          "n": 1,
+          "nombre": "Documentación y revisión técnica",
+          "corto": "Documentos",
+          "estado": "VALIDADO",
+          "fin": "2026-12-01"
+        },
+        {
+          "n": 2,
+          "nombre": "Inspección del inmueble",
+          "corto": "Inspección",
+          "estado": "VALIDADO",
+          "fin": "2026-12-04"
+        },
+        {
+          "n": 3,
+          "nombre": "Auditoría estructural del techo",
+          "corto": "Techo",
+          "estado": "VALIDADO",
+          "fin": "2026-12-04"
+        },
+        {
+          "n": 4,
+          "nombre": "Aprobación del diseño definitivo",
+          "corto": "Diseño",
+          "estado": "VALIDADO",
+          "fin": "2026-12-08"
+        },
+        {
+          "n": 5,
+          "nombre": "Cómputo y presupuesto",
+          "corto": "Cómputo",
+          "estado": "VALIDADO",
+          "fin": "2026-12-09"
+        },
+        {
+          "n": 6,
+          "nombre": "Adquisición de materiales",
+          "corto": "Compras",
+          "estado": "VALIDADO",
+          "fin": "2026-12-12"
+        },
+        {
+          "n": 7,
+          "nombre": "Recepción de equipos",
+          "corto": "Recepción",
+          "estado": "VALIDADO",
+          "fin": "2026-12-18"
+        },
+        {
+          "n": 8,
+          "nombre": "Preparación y señalización de obra",
+          "corto": "Señalización",
+          "estado": "VALIDADO",
+          "fin": "2026-12-21"
+        },
+        {
+          "n": 9,
+          "nombre": "Instalación de estructuras",
+          "corto": "Estructuras",
+          "estado": "VALIDADO",
+          "fin": "2026-12-21"
+        },
+        {
+          "n": 10,
+          "nombre": "Montaje de paneles",
+          "corto": "Paneles",
+          "estado": "INICIADO",
+          "fin": ""
+        },
+        {
+          "n": 11,
+          "nombre": "Instalación de canalizaciones",
+          "corto": "Canalización",
+          "estado": "PENDIENTE",
+          "fin": ""
+        },
+        {
+          "n": 12,
+          "nombre": "Tendido de conductores DC",
+          "corto": "Cable DC",
+          "estado": "PENDIENTE",
+          "fin": ""
+        },
+        {
+          "n": 13,
+          "nombre": "Instalación del inversor",
+          "corto": "Inversor",
+          "estado": "PENDIENTE",
+          "fin": ""
+        },
+        {
+          "n": 15,
+          "nombre": "Instalación de protecciones AC/DC",
+          "corto": "Protecciones",
+          "estado": "PENDIENTE",
+          "fin": ""
+        },
+        {
+          "n": 16,
+          "nombre": "Puesta a tierra",
+          "corto": "Tierra",
+          "estado": "PENDIENTE",
+          "fin": ""
+        },
+        {
+          "n": 17,
+          "nombre": "Conexionado",
+          "corto": "Conexión",
+          "estado": "PENDIENTE",
+          "fin": ""
+        },
+        {
+          "n": 18,
+          "nombre": "Inspección de calidad",
+          "corto": "Calidad",
+          "estado": "PENDIENTE",
+          "fin": ""
+        },
+        {
+          "n": 19,
+          "nombre": "Pruebas eléctricas",
+          "corto": "Pruebas",
+          "estado": "PENDIENTE",
+          "fin": ""
+        },
+        {
+          "n": 20,
+          "nombre": "Configuración y monitoreo",
+          "corto": "Monitoreo",
+          "estado": "PENDIENTE",
+          "fin": ""
+        },
+        {
+          "n": 21,
+          "nombre": "Puesta en marcha",
+          "corto": "Marcha",
+          "estado": "PENDIENTE",
+          "fin": ""
+        },
+        {
+          "n": 22,
+          "nombre": "Limpieza y orden de obra",
+          "corto": "Limpieza",
+          "estado": "PENDIENTE",
+          "fin": ""
+        },
+        {
+          "n": 23,
+          "nombre": "Entrega provisional",
+          "corto": "Provisional",
+          "estado": "PENDIENTE",
+          "fin": ""
+        },
+        {
+          "n": 24,
+          "nombre": "Corrección de observaciones",
+          "corto": "Corrección",
+          "estado": "PENDIENTE",
+          "fin": ""
+        },
+        {
+          "n": 25,
+          "nombre": "Entrega definitiva",
+          "corto": "Definitiva",
+          "estado": "PENDIENTE",
+          "fin": ""
+        }
+      ],
+      "fotos": [
+        {
+          "a": "386f83900cc8c781345bf4f151e7ceaf",
+          "t": "bfdad9b077f8e084facabffb209bf653",
+          "desc": "Fachada y techo",
+          "fecha": "2026-12-04T10:15:00"
+        },
+        {
+          "a": "975f9bf922466fa1308864916a89d403",
+          "t": "614cc840fad7856abfd01f2053501bf1",
+          "desc": "Primera fila de paneles",
+          "fecha": "2026-12-23T10:15:00"
+        }
+      ],
+      "obs": [
+        {
+          "texto": "Instalación: una plancha está suelta junto al borde norte.",
+          "estado": "Abierta",
+          "solucion": ""
+        }
+      ]
+    }
+  ]
+}

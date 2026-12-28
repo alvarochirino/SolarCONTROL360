@@ -1,0 +1,3223 @@
+[
+  {
+    "fecha": "2026-12-23T14:02:37.232Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNIZ6YP",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.233Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo4my07cmxm-H23",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.234Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo4my07cmxm-H24",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.235Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo4my07cmxm-H25",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.236Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "observaciones/OBS-MY07CNJOD5X",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.237Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "observaciones/OBS-MY07CNJPVUN",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.237Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "observaciones/OBS-MY07CNJPKZA",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.253Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07CNK0FUN",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.271Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07CNKMNSC",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.290Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07CNL5D3A",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.332Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07CNMB09I",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.348Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07CNMRXS7",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.365Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07CNN832T",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.381Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07CNNO167",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.397Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07CNO4U2H",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.412Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07CNOKNBS",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.431Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07CNP1BG5",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.437Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "proyectos/Pdemo5my07cnp8",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.450Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "documentos/DOC-MY07CNPD936",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.452Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "extracciones/Pdemo5my07cnp8",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.477Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNPQGIA",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.478Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNPQGIA",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.497Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNQGPP9",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.498Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNQGPP9",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.516Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNR03A4",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.517Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNR03A4",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.535Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNRIQ9E",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.536Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNRIQ9E",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.537Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "inspecciones/Pdemo5my07cnp8",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.538Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "computos/Pdemo5my07cnp8",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.540Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "computos/Pdemo5my07cnp8",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "congelado",
+      "aprobado",
+      "versiones"
+    ],
+    "motivo": "Aprobación de cómputo"
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.542Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "computos/Pdemo5my07cnp8",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "aprobado",
+      "versiones"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.543Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNS7OH7",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.544Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNS86PQ",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.545Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNS9QZ2",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.545Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNS9XIO",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.549Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNSD9BS",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.568Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNSET67",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.570Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNSET67",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.571Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "compras/CMP-MY07CNSZEIP",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.571Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNSZXDY",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.572Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNT0RH7",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.573Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNT1XWC",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.574Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNT2LE2",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.575Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNT38GG",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.575Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNT3XRC",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.576Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNT4Y31",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.577Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNT5WJO",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.577Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNT5CS8",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.578Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNT6BFU",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.578Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNT6MT4",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.579Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNT79HJ",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.583Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTBNN7",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.584Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTCTIA",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.585Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTDMA4",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.587Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTEAN5",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.588Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTG3QJ",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.588Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTG9UP",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.589Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTHZXV",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.590Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTIQLQ",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.591Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTJVBN",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.591Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTJQTF",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.592Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTKC6F",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.592Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTK79F",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.593Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTLSI8",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.593Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTLAPA",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.594Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTMZ1I",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.594Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTM5XM",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.595Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTNAGN",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.595Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTNFAK",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.597Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTPD6A",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.597Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTPX8R",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.598Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTQ9TO",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.599Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTRL07",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.600Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTSSP8",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.600Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTSC02",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.601Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTT57K",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.601Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTTWTZ",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.602Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTUQO5",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.603Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTVFZ0",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.603Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY07CNTVZZF",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.624Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNTWIR4",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.625Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNTWIR4",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.626Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "compras/CMP-MY07CNUIPIB",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.627Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "equipos/EQP-MY07CNUJ9KD",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.628Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "equipos/EQP-MY07CNUKR1T",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.629Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "equipos/EQP-MY07CNUL3SP",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.630Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "equipos/EQP-MY07CNUM48B",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.631Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "equipos/EQP-MY07CNUNS3C",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.632Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "equipos/EQP-MY07CNUOB5S",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.632Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "equipos/EQP-MY07CNUOH6D",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.633Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "equipos/EQP-MY07CNUPZN5",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.634Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "equipos/EQP-MY07CNUQE2Z",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.636Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "equipos/EQP-MY07CNUS0PQ",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.637Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "equipos/EQP-MY07CNUTANA",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.637Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "equipos/EQP-MY07CNUT7RH",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.638Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "equipos/EQP-MY07CNUUR5Z",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.638Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "seguridad/SEG-MY07CNUUUXQ",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.657Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNUVXZN",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.659Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNUVXZN",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.660Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "jornadas/JOR-MY07CNUVUCQ",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.661Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "seguridad/SEG-MY07CNVH3RL",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.662Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "jornadas/JOR-MY07CNVI86D",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.662Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "seguridad/SEG-MY07CNVITVY",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.664Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "jornadas/JOR-MY07CNVKRIY",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.665Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "seguridad/SEG-MY07CNVLJD1",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.665Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "jornadas/JOR-MY07CNVLT13",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.666Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "seguridad/SEG-MY07CNVMH50",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.666Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "jornadas/JOR-MY07CNVM8XH",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.667Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "seguridad/SEG-MY07CNVNWV8",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.667Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "jornadas/JOR-MY07CNVN267",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.687Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNVOEMD",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.688Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNVOEMD",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.689Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "herramientas/HER-MY07CNVOGS2",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.691Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "herramientas/HER-MY07CNWB51Y",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.692Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "herramientas/HER-MY07CNWCVAU",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.693Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "herramientas/HER-MY07CNWDY58",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.694Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "herramientas/HER-MY07CNWE8Y3",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.715Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNWFQMR",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.717Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNWFQMR",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.718Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "incidentes/INC-MY07CNWF44V",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.735Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNX3A3L",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.736Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNX3A3L",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.737Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "danos/DAN-MY07CNX33U9",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.738Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "preventivos/PRE-MY07CNXMVQP",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.739Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "preventivos/PRE-MY07CNXNYK5",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.740Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "loto/LOT-MY07CNXOKKP",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.740Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "loto/LOT-MY07CNXOUFG",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.741Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "loto/LOT-MY07CNXPL54",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.742Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "loto/LOT-MY07CNXQUZN",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.743Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "loto/LOT-MY07CNXR5DM",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.744Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "loto/LOT-MY07CNXRXY4",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.745Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "loto/LOT-MY07CNXTGOD",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.747Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "pruebas/PRU-MY07CNXV2AS",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.748Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "pruebas/PRU-MY07CNXWPAK",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.748Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "pruebas/PRU-MY07CNXW457",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.749Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "pruebas/PRU-MY07CNXXTEV",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.750Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "pruebas/PRU-MY07CNXYAJZ",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.750Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "pruebas/PRU-MY07CNXY8OZ",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.751Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "pruebas/PRU-MY07CNXZ3CU",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.769Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNY073W",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.770Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNY073W",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.771Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "pruebas/PRU-MY07CNY02YB",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.772Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "pruebas/PRU-MY07CNYKPW3",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.773Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "pruebas/PRU-MY07CNYLB9R",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.773Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "pruebas/PRU-MY07CNYLJ9H",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.774Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "pruebas/PRU-MY07CNYMLVC",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.775Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "pruebas/PRU-MY07CNYNX3T",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.776Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "pruebas/PRU-MY07CNYONL1",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.794Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNYODKA",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.795Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNYODKA",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.797Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "cambios/OC-MY07CNYOI77",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.798Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H01",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.798Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H02",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.799Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H03",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.800Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H04",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.801Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H05",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.802Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H06",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.802Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H07",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.803Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H08",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.825Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNZGZ5H",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.826Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CNZGZ5H",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.827Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H09",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.849Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO040IO",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.851Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO040IO",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.852Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H10",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.879Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO0ULES",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.884Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO0ULES",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.890Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H11",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.925Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO1X2PB",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.926Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO1X2PB",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.928Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H12",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.949Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO31OYW",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.950Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO31OYW",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.951Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H13",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.968Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO3K03B",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.969Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO3K03B",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.971Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H14",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.992Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO44ILH",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.994Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO44ILH",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:37.995Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H15",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.017Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO4S022",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.018Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO4S022",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.020Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H16",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.042Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO5GCPX",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.043Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO5GCPX",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.044Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H17",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.045Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H18",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.068Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO65SH6",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.070Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO65SH6",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.071Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H19",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.072Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H20",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.092Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO6WXTP",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.093Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO6WXTP",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.094Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H21",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.095Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H22",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.116Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO7JZPL",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.118Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO7JZPL",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.119Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H23",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.120Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H24",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.156Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO8OOMK",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.157Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY07CO8OOMK",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "fecha",
+      "fechaOrigen",
+      "lat",
+      "lon"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.158Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo5my07cnp8-H25",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.159Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "observaciones/OBS-MY07CO9B4PZ",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.160Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "observaciones/OBS-MY07CO9CUNK",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.161Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "observaciones/OBS-MY07CO9DK0F",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.177Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07CO9PWZ0",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.196Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07COAAWA3",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.215Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07COAUPHO",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.235Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07COBEQX8",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.251Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07COBUVBK",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.268Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07COCBUNA",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.284Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07COCROJK",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.301Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07COD8YG6",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.317Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07CODOAXW",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.334Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07COE5T6N",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.352Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07COEMLQR",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.371Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07COF5FZV",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.388Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07COFM386",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.403Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07COG2QDD",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.418Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07COGIP62",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.435Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "actas/ACT-MY07COGY50A",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.440Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "proyectos/Pdemo5my07cnp8",
+    "proyecto": "Pdemo5my07cnp8",
+    "cambios": [
+      "cerrado"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.442Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "proyectos/Pdemo6my07coh6",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.453Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "documentos/DOC-MY07COH9XUA",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.454Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "extracciones/Pdemo6my07coh6",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.455Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H01",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.456Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H02",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.457Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H03",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.458Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H04",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.458Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H05",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.459Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H06",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.460Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H07",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.460Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H08",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.461Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H09",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.462Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H10",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.462Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H11",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.464Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H12",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.464Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H13",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.465Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H15",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.466Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H16",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.467Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H17",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.467Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H18",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.468Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H19",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.469Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H20",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.469Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H21",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.470Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H22",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.471Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H23",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.471Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H24",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-23T14:02:38.472Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "hitos/Pdemo6my07coh6-H25",
+    "proyecto": "Pdemo6my07coh6",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T12:38:49.512Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "jornadas/JOR-MY1JSQSOZG8",
+    "proyecto": "Pdemo3my07cmrk",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T12:43:44.903Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY1JZ2P49GE",
+    "proyecto": "Pdemo3my07cmrk",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T12:43:44.905Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "equipos/EQP-MY1JZ2P4YW2",
+    "proyecto": "Pdemo3my07cmrk",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:54.169Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY1KL43E8OO",
+    "proyecto": "Pdemo1my07clrf",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:54.172Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "qrs/QR-MY1KL43DA81",
+    "proyecto": "Pdemo1my07clrf",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:54.996Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY1KL4XZH5R",
+    "proyecto": "Pdemo1my07clrf",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:54.997Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "qrs/QR-MY1KL4XZBKU",
+    "proyecto": "Pdemo1my07clrf",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:55.266Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY1KL5K7E75",
+    "proyecto": "Pdemo1my07clrf",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:55.267Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "gastos/GAS-MY1KL5JQY69",
+    "proyecto": "Pdemo1my07clrf",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:55.470Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY1KL5RRK0J",
+    "proyecto": "Pdemo1my07clrf",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:55.471Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "gastos/GAS-MY1KL5JQY69",
+    "proyecto": "Pdemo1my07clrf",
+    "cambios": [
+      "historial",
+      "estado",
+      "pago",
+      "confirmado"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:55.766Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY1KL5XAM19",
+    "proyecto": "Pdemo1my07clrf",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:55.767Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "gastos/GAS-MY1KL5WWLCJ",
+    "proyecto": "Pdemo1my07clrf",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:55.768Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY1KL6542FN",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:56.090Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY1KL6DCMZF",
+    "proyecto": "Pdemo1my07clrf",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:56.091Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "gastos/GAS-MY1KL5WWLCJ",
+    "proyecto": "Pdemo1my07clrf",
+    "cambios": [
+      "historial",
+      "estado",
+      "pago"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:56.408Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY1KL6EN00X",
+    "proyecto": "Pdemo1my07clrf",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:56.410Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "gastos/GAS-MY1KL6E55KW",
+    "proyecto": "Pdemo1my07clrf",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:56.412Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "gastos/GAS-MY1KL6N09EM",
+    "proyecto": "Pdemo1my07clrf",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:57.473Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY1KL6NHO9R",
+    "proyecto": "Pdemo1my07clrf",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:57.474Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "gastos/GAS-MY1KL6N1MBC",
+    "proyecto": "Pdemo1my07clrf",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:57.476Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY1KL7GKUE1",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:57.477Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "movimientos/MOV-MY1KL7GLQEB",
+    "proyecto": "",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:57.693Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY1KL7I7631",
+    "proyecto": "Pdemo3my07cmrk",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:57.694Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "qrs/QR-MY1KL7I7AHG",
+    "proyecto": "Pdemo3my07cmrk",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:57.975Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY1KL7N4HHR",
+    "proyecto": "Pdemo3my07cmrk",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:57.976Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "gastos/GAS-MY1KL7MRHZR",
+    "proyecto": "Pdemo3my07cmrk",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:58.275Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY1KL7VGR1B",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:58.277Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "qrs/QR-MY1KL7VGIC7",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:59.326Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY1KL839A94",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:59.328Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "gastos/GAS-MY1KL82UNL4",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:59.522Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY1KL8WHJ25",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:59.523Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "gastos/GAS-MY1KL8W4I6G",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:59.868Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "fotos/FOT-MY1KL91Z11L",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  },
+  {
+    "fecha": "2026-12-24T13:00:59.869Z",
+    "usuario": "u_propietario",
+    "rol": "ADMIN",
+    "ruta": "gastos/GAS-MY1KL91HB9G",
+    "proyecto": "Pdemo4my07cmxm",
+    "cambios": [
+      "alta"
+    ],
+    "motivo": ""
+  }
+]

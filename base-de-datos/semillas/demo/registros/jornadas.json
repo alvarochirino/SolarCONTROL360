@@ -1,0 +1,374 @@
+[
+  {
+    "actividades": "Señalización, replanteo y fijación de soportes.",
+    "actualizadoEn": "2026-12-23T14:02:35.751Z",
+    "actualizadoPor": "u_propietario",
+    "ausentes": [
+      "PER-MY07CLQX08L"
+    ],
+    "cierre": "17:00",
+    "creadoEn": "2026-12-23T14:02:35.751Z",
+    "creadoPor": "u_propietario",
+    "fecha": "2026-12-21",
+    "id": "JOR-MY07CMCPAM4",
+    "ingreso": "07:30",
+    "inicio": "08:00",
+    "pausa": "12:00",
+    "presentes": [
+      "PER-MY07CLQG44K",
+      "PER-MY07CLQT4K7",
+      "PER-MY07CLQU8RI"
+    ],
+    "proyectoId": "Pdemo1my07clrf",
+    "responsable": "Marcelo Demo",
+    "retorno": "13:00"
+  },
+  {
+    "actividades": "Montaje de paneles y canalización DC.",
+    "actualizadoEn": "2026-12-23T14:02:35.755Z",
+    "actualizadoPor": "u_propietario",
+    "ausentes": [],
+    "cierre": "17:00",
+    "creadoEn": "2026-12-23T14:02:35.755Z",
+    "creadoPor": "u_propietario",
+    "fecha": "2026-12-22",
+    "id": "JOR-MY07CMEJ6NC",
+    "ingreso": "07:30",
+    "inicio": "08:00",
+    "pausa": "12:00",
+    "presentes": [
+      "PER-MY07CLQG44K",
+      "PER-MY07CLQT4K7",
+      "PER-MY07CLQU8RI"
+    ],
+    "proyectoId": "Pdemo1my07clrf",
+    "responsable": "Marcelo Demo",
+    "retorno": "13:00"
+  },
+  {
+    "actividades": "",
+    "actualizadoEn": "2026-12-23T14:02:35.759Z",
+    "actualizadoPor": "u_propietario",
+    "ausentes": [],
+    "cierre": "",
+    "creadoEn": "2026-12-23T14:02:35.759Z",
+    "creadoPor": "u_propietario",
+    "fecha": "2026-12-23",
+    "id": "JOR-MY07CMEN3L2",
+    "ingreso": "07:30",
+    "inicio": "08:00",
+    "pausa": "",
+    "presentes": [
+      "PER-MY07CLQG44K",
+      "PER-MY07CLQT4K7",
+      "PER-MY07CLQU8RI"
+    ],
+    "proyectoId": "Pdemo1my07clrf",
+    "responsable": "Marcelo Demo",
+    "retorno": ""
+  },
+  {
+    "actividades": "Señalización, replanteo y fijación de soportes.",
+    "actualizadoEn": "2026-12-23T14:02:36.683Z",
+    "actualizadoPor": "u_propietario",
+    "ausentes": [
+      "PER-MY07CLQX08L"
+    ],
+    "cierre": "17:00",
+    "creadoEn": "2026-12-23T14:02:36.683Z",
+    "creadoPor": "u_propietario",
+    "fecha": "2026-12-14",
+    "id": "JOR-MY07CN3MZLA",
+    "ingreso": "07:30",
+    "inicio": "08:00",
+    "pausa": "12:00",
+    "presentes": [
+      "PER-MY07CLQG44K",
+      "PER-MY07CLQT4K7",
+      "PER-MY07CLQU8RI",
+      "PER-MY07CLQVX5E"
+    ],
+    "proyectoId": "Pdemo4my07cmxm",
+    "responsable": "Marcelo Demo",
+    "retorno": "13:00"
+  },
+  {
+    "actividades": "Montaje de paneles y canalización DC.",
+    "actualizadoEn": "2026-12-23T14:02:36.685Z",
+    "actualizadoPor": "u_propietario",
+    "ausentes": [],
+    "cierre": "17:00",
+    "creadoEn": "2026-12-23T14:02:36.685Z",
+    "creadoPor": "u_propietario",
+    "fecha": "2026-12-15",
+    "id": "JOR-MY07CN4DODG",
+    "ingreso": "07:30",
+    "inicio": "08:00",
+    "pausa": "12:00",
+    "presentes": [
+      "PER-MY07CLQG44K",
+      "PER-MY07CLQT4K7",
+      "PER-MY07CLQU8RI",
+      "PER-MY07CLQVX5E"
+    ],
+    "proyectoId": "Pdemo4my07cmxm",
+    "responsable": "Marcelo Demo",
+    "retorno": "13:00"
+  },
+  {
+    "actividades": "Tendido DC e instalación del inversor.",
+    "actualizadoEn": "2026-12-23T14:02:36.687Z",
+    "actualizadoPor": "u_propietario",
+    "ausentes": [],
+    "cierre": "17:00",
+    "creadoEn": "2026-12-23T14:02:36.687Z",
+    "creadoPor": "u_propietario",
+    "fecha": "2026-12-16",
+    "id": "JOR-MY07CN4F20T",
+    "ingreso": "07:30",
+    "inicio": "08:00",
+    "pausa": "12:00",
+    "presentes": [
+      "PER-MY07CLQG44K",
+      "PER-MY07CLQT4K7",
+      "PER-MY07CLQU8RI",
+      "PER-MY07CLQVX5E"
+    ],
+    "proyectoId": "Pdemo4my07cmxm",
+    "responsable": "Marcelo Demo",
+    "retorno": "13:00"
+  },
+  {
+    "actividades": "Protecciones, puesta a tierra y conexionado.",
+    "actualizadoEn": "2026-12-23T14:02:36.688Z",
+    "actualizadoPor": "u_propietario",
+    "ausentes": [],
+    "cierre": "17:00",
+    "creadoEn": "2026-12-23T14:02:36.688Z",
+    "creadoPor": "u_propietario",
+    "fecha": "2026-12-17",
+    "id": "JOR-MY07CN4GP2Y",
+    "ingreso": "07:30",
+    "inicio": "08:00",
+    "pausa": "12:00",
+    "presentes": [
+      "PER-MY07CLQG44K",
+      "PER-MY07CLQT4K7",
+      "PER-MY07CLQU8RI",
+      "PER-MY07CLQVX5E"
+    ],
+    "proyectoId": "Pdemo4my07cmxm",
+    "responsable": "Marcelo Demo",
+    "retorno": "13:00"
+  },
+  {
+    "actividades": "Inspección de calidad y pruebas eléctricas.",
+    "actualizadoEn": "2026-12-23T14:02:36.690Z",
+    "actualizadoPor": "u_propietario",
+    "ausentes": [],
+    "cierre": "17:00",
+    "creadoEn": "2026-12-23T14:02:36.690Z",
+    "creadoPor": "u_propietario",
+    "fecha": "2026-12-18",
+    "id": "JOR-MY07CN4IFRQ",
+    "ingreso": "07:30",
+    "inicio": "08:00",
+    "pausa": "12:00",
+    "presentes": [
+      "PER-MY07CLQG44K",
+      "PER-MY07CLQT4K7",
+      "PER-MY07CLQU8RI",
+      "PER-MY07CLQVX5E"
+    ],
+    "proyectoId": "Pdemo4my07cmxm",
+    "responsable": "Marcelo Demo",
+    "retorno": "13:00"
+  },
+  {
+    "actividades": "Puesta en marcha, limpieza y entrega.",
+    "actualizadoEn": "2026-12-23T14:02:36.691Z",
+    "actualizadoPor": "u_propietario",
+    "ausentes": [],
+    "cierre": "17:00",
+    "creadoEn": "2026-12-23T14:02:36.691Z",
+    "creadoPor": "u_propietario",
+    "fecha": "2026-12-19",
+    "id": "JOR-MY07CN4JTNI",
+    "ingreso": "07:30",
+    "inicio": "08:00",
+    "pausa": "12:00",
+    "presentes": [
+      "PER-MY07CLQG44K",
+      "PER-MY07CLQT4K7",
+      "PER-MY07CLQU8RI",
+      "PER-MY07CLQVX5E"
+    ],
+    "proyectoId": "Pdemo4my07cmxm",
+    "responsable": "Marcelo Demo",
+    "retorno": "13:00"
+  },
+  {
+    "actividades": "Señalización, replanteo y fijación de soportes.",
+    "actualizadoEn": "2026-12-23T14:02:37.660Z",
+    "actualizadoPor": "u_propietario",
+    "ausentes": [
+      "PER-MY07CLQX08L"
+    ],
+    "cierre": "17:00",
+    "creadoEn": "2026-12-23T14:02:37.660Z",
+    "creadoPor": "u_propietario",
+    "fecha": "2026-10-24",
+    "id": "JOR-MY07CNUVUCQ",
+    "ingreso": "07:30",
+    "inicio": "08:00",
+    "pausa": "12:00",
+    "presentes": [
+      "PER-MY07CLQG44K",
+      "PER-MY07CLQT4K7",
+      "PER-MY07CLQU8RI",
+      "PER-MY07CLQVX5E"
+    ],
+    "proyectoId": "Pdemo5my07cnp8",
+    "responsable": "Marcelo Demo",
+    "retorno": "13:00"
+  },
+  {
+    "actividades": "Montaje de paneles y canalización DC.",
+    "actualizadoEn": "2026-12-23T14:02:37.662Z",
+    "actualizadoPor": "u_propietario",
+    "ausentes": [],
+    "cierre": "17:00",
+    "creadoEn": "2026-12-23T14:02:37.662Z",
+    "creadoPor": "u_propietario",
+    "fecha": "2026-10-25",
+    "id": "JOR-MY07CNVI86D",
+    "ingreso": "07:30",
+    "inicio": "08:00",
+    "pausa": "12:00",
+    "presentes": [
+      "PER-MY07CLQG44K",
+      "PER-MY07CLQT4K7",
+      "PER-MY07CLQU8RI",
+      "PER-MY07CLQVX5E"
+    ],
+    "proyectoId": "Pdemo5my07cnp8",
+    "responsable": "Marcelo Demo",
+    "retorno": "13:00"
+  },
+  {
+    "actividades": "Tendido DC e instalación del inversor.",
+    "actualizadoEn": "2026-12-23T14:02:37.664Z",
+    "actualizadoPor": "u_propietario",
+    "ausentes": [],
+    "cierre": "17:00",
+    "creadoEn": "2026-12-23T14:02:37.664Z",
+    "creadoPor": "u_propietario",
+    "fecha": "2026-10-26",
+    "id": "JOR-MY07CNVKRIY",
+    "ingreso": "07:30",
+    "inicio": "08:00",
+    "pausa": "12:00",
+    "presentes": [
+      "PER-MY07CLQG44K",
+      "PER-MY07CLQT4K7",
+      "PER-MY07CLQU8RI",
+      "PER-MY07CLQVX5E"
+    ],
+    "proyectoId": "Pdemo5my07cnp8",
+    "responsable": "Marcelo Demo",
+    "retorno": "13:00"
+  },
+  {
+    "actividades": "Protecciones, puesta a tierra y conexionado.",
+    "actualizadoEn": "2026-12-23T14:02:37.665Z",
+    "actualizadoPor": "u_propietario",
+    "ausentes": [],
+    "cierre": "17:00",
+    "creadoEn": "2026-12-23T14:02:37.665Z",
+    "creadoPor": "u_propietario",
+    "fecha": "2026-10-27",
+    "id": "JOR-MY07CNVLT13",
+    "ingreso": "07:30",
+    "inicio": "08:00",
+    "pausa": "12:00",
+    "presentes": [
+      "PER-MY07CLQG44K",
+      "PER-MY07CLQT4K7",
+      "PER-MY07CLQU8RI",
+      "PER-MY07CLQVX5E"
+    ],
+    "proyectoId": "Pdemo5my07cnp8",
+    "responsable": "Marcelo Demo",
+    "retorno": "13:00"
+  },
+  {
+    "actividades": "Inspección de calidad y pruebas eléctricas.",
+    "actualizadoEn": "2026-12-23T14:02:37.666Z",
+    "actualizadoPor": "u_propietario",
+    "ausentes": [],
+    "cierre": "17:00",
+    "creadoEn": "2026-12-23T14:02:37.666Z",
+    "creadoPor": "u_propietario",
+    "fecha": "2026-10-28",
+    "id": "JOR-MY07CNVM8XH",
+    "ingreso": "07:30",
+    "inicio": "08:00",
+    "pausa": "12:00",
+    "presentes": [
+      "PER-MY07CLQG44K",
+      "PER-MY07CLQT4K7",
+      "PER-MY07CLQU8RI",
+      "PER-MY07CLQVX5E"
+    ],
+    "proyectoId": "Pdemo5my07cnp8",
+    "responsable": "Marcelo Demo",
+    "retorno": "13:00"
+  },
+  {
+    "actividades": "Puesta en marcha, limpieza y entrega.",
+    "actualizadoEn": "2026-12-23T14:02:37.667Z",
+    "actualizadoPor": "u_propietario",
+    "ausentes": [],
+    "cierre": "17:00",
+    "creadoEn": "2026-12-23T14:02:37.667Z",
+    "creadoPor": "u_propietario",
+    "fecha": "2026-10-29",
+    "id": "JOR-MY07CNVN267",
+    "ingreso": "07:30",
+    "inicio": "08:00",
+    "pausa": "12:00",
+    "presentes": [
+      "PER-MY07CLQG44K",
+      "PER-MY07CLQT4K7",
+      "PER-MY07CLQU8RI",
+      "PER-MY07CLQVX5E"
+    ],
+    "proyectoId": "Pdemo5my07cnp8",
+    "responsable": "Marcelo Demo",
+    "retorno": "13:00"
+  },
+  {
+    "actividades": "",
+    "actualizadoEn": "2026-12-24T12:38:49.512Z",
+    "actualizadoPor": "u_propietario",
+    "ausentes": [
+      "PER-MY07CLQX08L",
+      "PER-MY07CLQU8RI",
+      "PER-MY07CLQR3G9"
+    ],
+    "cierre": "",
+    "creadoEn": "2026-12-24T12:38:49.512Z",
+    "creadoPor": "u_propietario",
+    "fecha": "2026-12-24",
+    "id": "JOR-MY1JSQSOZG8",
+    "ingreso": "08:38",
+    "inicio": "09:10",
+    "pausa": "",
+    "presentes": [
+      "PER-MY07CLQVX5E"
+    ],
+    "proyectoId": "Pdemo3my07cmrk",
+    "responsable": "Diego Demo",
+    "retorno": ""
+  }
+]

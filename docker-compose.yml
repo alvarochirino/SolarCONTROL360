@@ -1,0 +1,13 @@
+# Base de datos para trabajar en la computadora: docker compose up -d
+# Si el puerto 5432 está ocupado: poner PUERTO_BD=5433 en .env y el mismo puerto en DATABASE_URL
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: sc360
+      POSTGRES_PASSWORD: sc360
+      POSTGRES_DB: sc360
+    ports: ["127.0.0.1:${PUERTO_BD:-5432}:5432"]
+    volumes: ["datos:/var/lib/postgresql/data"]
+volumes:
+  datos:

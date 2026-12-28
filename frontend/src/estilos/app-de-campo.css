@@ -1,0 +1,542 @@
+/* App de campo */
+.encampo #nav,
+.encampo #menu {
+  display: none;
+}
+.encampo #cu {
+  display: block;
+}
+.encampo #main {
+  max-width: 620px;
+  margin: auto;
+  padding: 0 16px 110px;
+}
+.encampo .banda {
+  margin: 0 -16px;
+}
+.camp h1 {
+  font-size: 30px;
+  margin-top: 18px;
+}
+.camp h2 {
+  margin-top: 24px;
+}
+.camp {
+  font-size: 17px;
+}
+.ch {
+  background: var(--az);
+  color: #e3ecf3;
+  margin: 0 -16px;
+  padding: 4px 16px 18px;
+}
+.ch h1 {
+  color: #fff;
+}
+.ch p {
+  margin: 6px 0 12px;
+}
+.ch select {
+  width: 100%;
+  min-height: 50px;
+  border: 0;
+  border-radius: 8px;
+  padding: 0 12px;
+  background: #fff;
+  color: var(--ink);
+  font-weight: 600;
+}
+.ch .cdir {
+  margin: 8px 0 0;
+}
+.ch a {
+  color: #ffc15e;
+}
+.guia {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  background: #fff3dc;
+  margin: 14px 0;
+  border-radius: 12px;
+  padding: 10px 12px 10px 0;
+  overflow: hidden;
+}
+.ch + .guia {
+  margin: 0 -16px;
+  border-radius: 0;
+  padding-left: 8px;
+}
+.guia img {
+  width: 84px;
+  height: 84px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 50%;
+  flex: none;
+  margin-left: 8px;
+}
+.guia > div {
+  flex: 1;
+}
+.guia b {
+  color: #7a4300;
+}
+.guia p {
+  margin: 2px 0;
+  line-height: 1.35;
+}
+.guia button {
+  min-height: 44px;
+  border: 0;
+  background: none;
+  color: #7a4300;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.sig {
+  background: #f59a23;
+  color: #1d1503;
+  border-radius: 14px;
+  padding: 18px;
+  margin: 16px 0;
+}
+.sig h2 {
+  margin: 2px 0 4px;
+  color: #1d1503;
+  font-size: 27px;
+}
+.sig small {
+  color: #4d3000;
+  font-weight: 600;
+}
+.sig p {
+  margin: 4px 0 12px;
+}
+.cb {
+  width: 100%;
+  min-height: 56px;
+  border: 2px solid var(--az);
+  background: #fff;
+  color: var(--az);
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 18px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+.cb.pri {
+  background: var(--ve);
+  border-color: var(--ve);
+  color: #fff;
+}
+.sig .cb.pri {
+  background: var(--az);
+  border-color: var(--az);
+}
+.est3 {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin: 0;
+}
+.est3 li {
+  background: #e6edf3;
+  border-radius: 8px;
+  padding: 9px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.est3 .si {
+  background: var(--sol);
+  color: #14572f;
+}
+.ap b {
+  display: block;
+  font:
+    700 32px/1 "Barlow Semi Condensed",
+    Barlow,
+    sans-serif;
+  color: var(--az);
+}
+.cg {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 16px;
+}
+.cg button {
+  min-height: 112px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--az);
+  color: #fff;
+  font-weight: 600;
+  font-size: 17px;
+  line-height: 1.15;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  align-items: center;
+  justify-content: center;
+}
+.cg svg,
+.ctab svg {
+  width: 34px;
+  height: 34px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.cg svg {
+  stroke: #ffc15e;
+}
+.ctab {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #fff;
+  border-top: 1px solid var(--li);
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  z-index: 15;
+  max-width: 620px;
+  margin: auto;
+}
+.ctab a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 66px;
+  font-size: 14px;
+  text-decoration: none;
+  color: var(--gr);
+  font-weight: 600;
+}
+.ctab svg {
+  width: 26px;
+  height: 26px;
+}
+.ctab [aria-current] {
+  color: var(--ve);
+  box-shadow: inset 0 4px var(--ve);
+}
+.encampo #aviso {
+  bottom: 80px;
+}
+.ce,
+.cl {
+  list-style: none;
+  padding: 0;
+}
+.ce button {
+  width: 100%;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  text-align: left;
+  border: 0;
+  border-bottom: 1px solid var(--li);
+  background: none;
+  min-height: 68px;
+  padding: 8px 0;
+  cursor: pointer;
+}
+.ce b {
+  width: 46px;
+  height: 46px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 5px;
+  background: #17395c;
+  color: #fff;
+  font-size: 20px;
+}
+.ce .validado b {
+  background: var(--ve2);
+  color: #062414;
+}
+.ce .iniciado b {
+  background: #f59a23;
+  color: #1d1503;
+}
+.ce .concluido b {
+  background: #5b93bd;
+  color: #06182a;
+}
+.ce strong,
+.ce small {
+  display: block;
+}
+.volver {
+  border: 0;
+  background: none;
+  color: var(--az2);
+  font-weight: 600;
+  min-height: 44px;
+  padding: 0;
+  margin-top: 8px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+.volver + h1 {
+  margin-top: 4px;
+}
+.antes {
+  padding-left: 20px;
+}
+.antes li {
+  margin: 7px 0;
+}
+.okc {
+  background: var(--sol);
+  color: #14572f;
+  border-radius: 10px;
+  padding: 14px;
+  font-weight: 600;
+}
+.aunno {
+  background: #e6edf3;
+  border-radius: 10px;
+  padding: 14px;
+}
+.aunno ul {
+  margin: 6px 0;
+  padding-left: 20px;
+}
+.cs {
+  border: 2px solid var(--li);
+  border-radius: 12px;
+  padding: 14px;
+  margin: 12px 0;
+}
+.cs.ok {
+  border-color: var(--ve2);
+}
+.cs p {
+  margin: 4px 0;
+}
+.cf {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
+.cf button {
+  min-height: 80px;
+  border: 2px solid var(--li);
+  border-radius: 10px;
+  background: #fff;
+  text-align: left;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+.cf .pri {
+  border-color: #f59a23;
+  background: #fff3dc;
+}
+.cf b,
+.cf small {
+  display: block;
+  line-height: 1.2;
+}
+.cl li {
+  border-bottom: 1px solid var(--li);
+}
+.cl button {
+  width: 100%;
+  min-height: 58px;
+  text-align: left;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  padding: 6px 0;
+}
+.cl b {
+  overflow-wrap: anywhere;
+}
+.cl small {
+  display: block;
+}
+.hab,
+.perm {
+  list-style: none;
+  padding: 0;
+}
+.hab li,
+.perm li {
+  padding: 10px 0 10px 34px;
+  border-bottom: 1px solid var(--li);
+  position: relative;
+}
+.hab b {
+  display: block;
+}
+.perm li::before,
+.hab li::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 15px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid #9aa9b5;
+}
+.perm .si::before,
+.hab .si::before {
+  background: var(--ve2);
+  border-color: var(--ve2);
+}
+.perm .no {
+  color: var(--gr);
+}
+#escaner {
+  position: fixed;
+  inset: 0;
+  background: #fff;
+  z-index: 50;
+  overflow: auto;
+  padding: 12px 16px 90px;
+}
+#escaner[hidden] {
+  display: none;
+}
+#escaner header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.vid {
+  position: relative;
+  background: #0b1d30;
+  border-radius: 12px;
+  overflow: hidden;
+  height: 38vh;
+  max-width: 620px;
+  margin: 0 auto 12px;
+}
+.vid video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.vid i {
+  position: absolute;
+  inset: 26% 8%;
+  border: 4px solid #f59a23;
+  border-radius: 10px;
+}
+.vid p {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: 0;
+  background: #0b1d30cc;
+  color: #fff;
+  padding: 10px 14px;
+  text-align: center;
+  max-width: none;
+}
+.sinv .vid {
+  height: 92px;
+}
+.sinv .vid i,
+.sinv video {
+  display: none;
+}
+#escaner form,
+#esn,
+#esl {
+  max-width: 620px;
+  margin-inline: auto;
+}
+#esl {
+  list-style: none;
+  padding: 0;
+}
+#esl li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid var(--li);
+  padding: 8px 0;
+}
+#esl b,
+#esl small {
+  display: block;
+  overflow-wrap: anywhere;
+}
+#escaner footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #fff;
+  border-top: 1px solid var(--li);
+  padding: 12px 16px;
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+#escaner .rej {
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+@media (max-width: 900px) {
+  #acceso {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .acard {
+    margin: auto 16px 0;
+    margin-top: max(24px, 9vh);
+    padding: 24px;
+    width: auto;
+    max-width: 460px;
+    align-self: center;
+    width: calc(100% - 32px);
+  }
+  .acard > img {
+    width: 170px;
+  }
+  .anot {
+    margin: 0 16px;
+    align-self: center;
+    width: calc(100% - 32px);
+    max-width: 460px;
+  }
+  .aseg {
+    padding: 8px 16px;
+    margin-top: auto;
+    flex: none;
+  }
+  .anot,
+  .acard {
+    flex: none;
+  }
+  .np {
+    margin: 0 -16px;
+    min-height: 340px;
+  }
+  .np a {
+    padding: 100px 16px 18px;
+  }
+  .nh h1 {
+    font-size: 32px;
+  }
+}

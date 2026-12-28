@@ -1,0 +1,163 @@
+/* Predimensionador */
+.lims {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.lims button {
+  min-height: 42px;
+  border: 1px solid var(--az2);
+  border-radius: 20px;
+  background: #e6edf3;
+  color: var(--az);
+  font-weight: 600;
+  padding: 0 14px;
+  cursor: pointer;
+}
+.bases {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(118px, 1fr));
+  gap: 8px;
+  margin: 12px 0;
+}
+.bases button {
+  min-height: 84px;
+  border: 2px solid #9aa9b5;
+  border-radius: 10px;
+  background: #fff;
+  color: var(--az);
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 1.15;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  padding: 8px;
+}
+.bases svg {
+  width: 28px;
+  height: 28px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.bases [aria-pressed="true"] {
+  background: var(--az);
+  border-color: var(--az);
+  color: #fff;
+}
+.eg {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 12px 14px;
+  margin: 10px 0;
+  align-items: start;
+}
+.ec {
+  font-size: 15px;
+  font-weight: 600;
+}
+.ec i {
+  font-weight: 400;
+  color: var(--gr);
+}
+.ec input,
+.ec select {
+  display: block;
+  width: 100%;
+  min-height: 50px;
+  border: 1px solid #8b9aa7;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 18px;
+  font-weight: 500;
+  background: #fff;
+  color: var(--ink);
+  margin-top: 3px;
+}
+.ec small {
+  display: block;
+  font-weight: 400;
+  margin-top: 2px;
+}
+.ec2 {
+  align-self: end;
+}
+.cif {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 14px 18px;
+}
+.cif b {
+  display: block;
+  font:
+    700 27px/1.1 "Barlow Semi Condensed",
+    Barlow,
+    sans-serif;
+  color: var(--az);
+}
+.cif small {
+  display: block;
+}
+.cotz {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
+}
+.gme {
+  margin: 0;
+}
+.gme figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  font-size: 14px;
+  color: var(--gr);
+}
+.gme i {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 6px;
+}
+.gme svg {
+  width: 100%;
+  max-width: 900px;
+}
+.gme line {
+  stroke: var(--li);
+}
+.gme text {
+  font-size: 13px;
+  fill: #5b6b7a;
+}
+@media (max-width: 1000px) {
+  .cotz {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+}
+@media (max-width: 600px) {
+  .bases,
+  .eg {
+    grid-template-columns: 1fr 1fr;
+  }
+  .cif {
+    grid-template-columns: 1fr 1fr;
+  }
+  .gme svg {
+    min-width: 560px;
+  }
+  .gme {
+    overflow-x: auto;
+  }
+}

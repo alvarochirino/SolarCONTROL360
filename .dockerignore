@@ -1,0 +1,9 @@
+node_modules
+movil
+**/node_modules
+**/dist
+.env
+.git
+archivos
+docs
+*.md

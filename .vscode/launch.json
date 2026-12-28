@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Backend (con depurador)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/backend/src/servidor.js",
+      "envFile": "${workspaceFolder}/.env",
+      "skipFiles": ["<node_internals>/**"]
+    },
+    { "name": "Frontend en Chrome", "type": "chrome", "request": "launch", "url": "http://localhost:5173", "webRoot": "${workspaceFolder}/frontend" }
+  ]
+}

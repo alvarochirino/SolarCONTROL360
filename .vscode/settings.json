@@ -1,0 +1,6 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[sql]": { "editor.formatOnSave": false },
+  "search.exclude": { "**/dist": true, "**/package-lock.json": true, "base-de-datos/semillas/demo": true }
+}

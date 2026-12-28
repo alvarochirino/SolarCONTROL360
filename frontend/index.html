@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>SOLARCONTROL 360</title>
+    <meta name="description" content="Plataforma de control de obra para instalaciones solares residenciales de ARQPLAN Solar." />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#12304f" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="/img/icono-192.png" />
+    <link rel="apple-touch-icon" href="/img/icono-192.png" />
+  </head>
+  <body class="enacceso">
+    <section id="acceso" data-hora="dia" aria-label="Acceso">
+      <div class="acard">
+        <img src="/img/logo.jpg" alt="ARQPLAN Solar" width="360" height="310" style="height: auto" />
+        <p class="sis">SOLARCONTROL 360</p>
+        <div id="acc-cuerpo">
+          <h1>Bienvenido</h1>
+          <p>Un momento, por favor. Estamos verificando su cuenta.</p>
+        </div>
+      </div>
+      <aside class="anot" hidden>
+        <h2>Actualidad solar</h2>
+        <ul id="acc-not"></ul>
+      </aside>
+      <div class="aseg"><img src="/img/guia.jpg" alt="" /><p id="acc-seg"></p></div>
+    </section>
+    <script src="/inicio.js"></script>
+    <header id="top">
+      <button id="menu" aria-label="Abrir menú"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" /></svg></button>
+      <a class="marca" href="#inicio"><img src="/img/logo.jpg" alt="ARQPLAN Solar" />SOLARCONTROL 360</a>
+      <span id="red" class="red" role="status"></span>
+      <button id="sos" data-form="emergencia">Emergencia</button>
+    </header>
+    <div id="cu">
+      <nav id="nav" aria-label="Principal"></nav>
+      <main id="main"><p>Cargando SOLARCONTROL 360…</p></main>
+    </div>
+    <div id="escaner" role="dialog" aria-label="Escanear equipos" hidden></div>
+    <dialog id="dlg"></dialog>
+    <div id="aviso" role="status"></div>
+    <script type="module" src="/src/principal.js"></script>
+  </body>
+</html>

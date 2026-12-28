@@ -1,0 +1,118 @@
+/* Marco */
+#top {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: #fff;
+  border-bottom: 1px solid var(--li);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 16px;
+}
+#top .marca {
+  font:
+    700 21px "Barlow Semi Condensed",
+    sans-serif;
+  color: var(--az);
+  text-decoration: none;
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  margin-right: auto;
+}
+#top .marca svg {
+  width: 28px;
+  height: 28px;
+}
+#menu {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: none;
+  padding: 10px;
+}
+#menu svg {
+  stroke: var(--az);
+  stroke-width: 2.4;
+  fill: none;
+}
+.red {
+  font-size: 14px;
+  color: var(--ve);
+  font-weight: 600;
+}
+.red.pend {
+  color: var(--az);
+  background: #e6edf3;
+  border-radius: 20px;
+  padding: 3px 10px;
+}
+#sos {
+  background: var(--ro);
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  min-height: 44px;
+  padding: 0 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+#cu {
+  display: grid;
+  grid-template-columns: 216px minmax(0, 1fr);
+}
+#nav {
+  background: var(--az);
+  padding: 12px 10px;
+  position: sticky;
+  top: 61px;
+  height: calc(100vh - 61px);
+  overflow: auto;
+}
+#nav a {
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  min-height: 46px;
+  padding: 0 12px;
+  border-radius: 6px;
+  color: #dbe6ef;
+  text-decoration: none;
+  font-weight: 500;
+}
+#nav a:hover {
+  background: var(--az2);
+}
+#nav a[aria-current] {
+  background: var(--ve);
+  color: #fff;
+  font-weight: 600;
+}
+#nav svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+#main {
+  padding: 20px 24px 80px;
+  max-width: 1240px;
+  width: 100%;
+}
+.cliente #nav,
+.cliente #menu,
+.cliente #red,
+.cliente #sos {
+  display: none;
+}
+.cliente #cu {
+  display: block;
+}
+.cliente #main {
+  margin: auto;
+}

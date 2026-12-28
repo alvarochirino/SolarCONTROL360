@@ -1,0 +1,65 @@
+[
+  {
+    "id": "u_demo_director",
+    "correo": "director@demo.sc360",
+    "nombre": "Rosa Demo",
+    "tipo": "EQUIPO",
+    "rol": "DIRECTOR",
+    "persona": "PER-MY07CLQR3G9"
+  },
+  {
+    "id": "u_demo_supervisor",
+    "correo": "supervisor@demo.sc360",
+    "nombre": "Marcelo Demo",
+    "tipo": "EQUIPO",
+    "rol": "SUPERVISOR",
+    "persona": "PER-MY07CLQG44K"
+  },
+  {
+    "id": "u_demo_tecnico",
+    "correo": "tecnico@demo.sc360",
+    "nombre": "Juan Demo",
+    "tipo": "EQUIPO",
+    "rol": "TECNICO",
+    "persona": "PER-MY07CLQT4K7"
+  },
+  {
+    "id": "u_demo_seguridad",
+    "correo": "seguridad@demo.sc360",
+    "nombre": "Elena Demo",
+    "tipo": "EQUIPO",
+    "rol": "SEGURIDAD",
+    "persona": "PER-MY07CLQW21S"
+  },
+  {
+    "id": "u_demo_almacen",
+    "correo": "almacen@demo.sc360",
+    "nombre": "Pedro Demo",
+    "tipo": "EQUIPO",
+    "rol": "ALMACEN",
+    "persona": "PER-MY07CLQXLDG"
+  },
+  {
+    "id": "u_demo_administracion",
+    "correo": "administracion@demo.sc360",
+    "nombre": "Administración Demo",
+    "tipo": "EQUIPO",
+    "rol": "ADMINISTRACION",
+    "persona": ""
+  },
+  {
+    "id": "u_demo_consulta",
+    "correo": "consulta@demo.sc360",
+    "nombre": "Consulta Demo",
+    "tipo": "EQUIPO",
+    "rol": "CONSULTA",
+    "persona": ""
+  },
+  {
+    "id": "u_demo_cliente",
+    "correo": "cliente@demo.sc360",
+    "nombre": "Familia Rojas (demo)",
+    "tipo": "CLIENTE",
+    "proyecto": "Pdemo1my07clrf"
+  }
+]

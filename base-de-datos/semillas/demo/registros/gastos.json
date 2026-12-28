@@ -1,0 +1,449 @@
+[
+  {
+    "actualizadoEn": "2026-12-24T13:00:55.471Z",
+    "actualizadoPor": "u_propietario",
+    "codigo": "SC-DEMO-001/G1-69",
+    "confirmado": {
+      "fecha": "2026-12-24",
+      "por": "u_propietario"
+    },
+    "creadoEn": "2026-12-24T13:00:55.267Z",
+    "creadoPor": "u_propietario",
+    "demo": true,
+    "destinoT": "Calle de ejemplo 12, zona Equipetrol, Santa Cruz de la Sierra",
+    "entrega": {
+      "detalle": "",
+      "doc": "TD-101",
+      "estado": "Completa y sin daños",
+      "fecha": "2026-12-19",
+      "hora": "09:10",
+      "motivo": "",
+      "recibio": "Marcelo Demo"
+    },
+    "estado": "CONFIRMADO",
+    "extra": 30,
+    "fecha": "2026-12-19",
+    "flete": 220,
+    "historial": [
+      {
+        "f": "2026-12-19T09:20:00",
+        "por": "u_propietario",
+        "t": "Registrado"
+      },
+      {
+        "f": "2026-12-23T15:00:00.000Z",
+        "por": "u_propietario",
+        "t": "Pagado",
+        "x": "QR DEMO-5001"
+      }
+    ],
+    "hora": "08:00",
+    "id": "GAS-MY1KL5JQY69",
+    "items": [
+      {
+        "cant": 10,
+        "cod": "EQ-01",
+        "desc": "Panel solar fotovoltaico",
+        "precio": null,
+        "spec": "550 Wp, en pallet y de canto",
+        "u": "u"
+      }
+    ],
+    "km": 14,
+    "momento": "ENTREGA",
+    "obs": "Registro de demostración",
+    "observado": null,
+    "origenT": "Almacén de ejemplo, Parque Industrial, Santa Cruz de la Sierra",
+    "pago": {
+      "en": "2026-12-23T15:00:00.000Z",
+      "fecha": "2026-12-23",
+      "id": "PAG-MY1KL5R8VAT",
+      "lote": 250,
+      "metodo": "QR",
+      "monto": 250,
+      "n": 1,
+      "nota": "",
+      "por": "u_propietario",
+      "trans": "DEMO-5001"
+    },
+    "placa": "DEMO-001",
+    "proveedor": "Transportes Demo",
+    "proyectoId": "Pdemo1my07clrf",
+    "qrId": "QR-MY1KL4XZBKU",
+    "quien": "DIRECTO",
+    "tipo": "TRANSPORTE",
+    "total": 250,
+    "vehiculo": "Camión de 3 t",
+    "viaje": "Ida"
+  },
+  {
+    "actualizadoEn": "2026-12-24T13:00:56.091Z",
+    "actualizadoPor": "u_propietario",
+    "codigo": "SC-DEMO-001/G2-CJ",
+    "creadoEn": "2026-12-24T13:00:55.767Z",
+    "creadoPor": "u_propietario",
+    "demo": true,
+    "destino": "OBRA",
+    "doc": "F-2201",
+    "estado": "PAGADO",
+    "fecha": "2026-12-22",
+    "historial": [
+      {
+        "f": "2026-12-22T09:20:00",
+        "por": "u_propietario",
+        "t": "Registrado"
+      },
+      {
+        "f": "2026-12-23T15:00:00.000Z",
+        "por": "u_propietario",
+        "t": "Pagado",
+        "x": "QR DEMO-5002"
+      }
+    ],
+    "id": "GAS-MY1KL5WWLCJ",
+    "items": [
+      {
+        "cant": 6,
+        "cod": "CA-01",
+        "desc": "Tubo conduit DC",
+        "precio": 14,
+        "spec": "Resistente a UV en exterior; diámetro según ocupación",
+        "u": "m"
+      },
+      {
+        "cant": 2,
+        "cod": "",
+        "desc": "Broca para metal 8 mm",
+        "precio": 18,
+        "spec": "HSS, 8 mm",
+        "u": "pza"
+      }
+    ],
+    "obs": "Registro de demostración",
+    "observado": null,
+    "pago": {
+      "en": "2026-12-23T15:00:00.000Z",
+      "fecha": "2026-12-23",
+      "id": "PAG-MY1KL6551FL",
+      "lote": 120,
+      "metodo": "QR",
+      "monto": 120,
+      "n": 1,
+      "nota": "",
+      "por": "u_propietario",
+      "trans": "DEMO-5002"
+    },
+    "proveedor": "Ferretería Demo",
+    "proyectoId": "Pdemo1my07clrf",
+    "qrId": "QR-MY1KL43DA81",
+    "quien": "REPOSICION",
+    "tipo": "COMPRA",
+    "tipoDoc": "Factura",
+    "total": 120
+  },
+  {
+    "actualizadoEn": "2026-12-24T13:00:56.410Z",
+    "actualizadoPor": "u_propietario",
+    "codigo": "SC-DEMO-001/G3-KW",
+    "creadoEn": "2026-12-24T13:00:56.410Z",
+    "creadoPor": "u_propietario",
+    "demo": true,
+    "destino": "OBRA",
+    "doc": "F-880",
+    "estado": "ENVIADO",
+    "fecha": "2026-12-24",
+    "historial": [
+      {
+        "f": "2026-12-24T09:20:00",
+        "por": "u_propietario",
+        "t": "Registrado"
+      }
+    ],
+    "id": "GAS-MY1KL6E55KW",
+    "items": [
+      {
+        "cant": 4,
+        "cod": "",
+        "desc": "Cinta aislante 20 m",
+        "precio": 12,
+        "spec": "PVC, 600 V, 19 mm",
+        "u": "rollo"
+      },
+      {
+        "cant": 1,
+        "cod": "",
+        "desc": "Amarras negras 200 mm",
+        "precio": 35,
+        "spec": "Resistentes a rayos UV, 100 unidades",
+        "u": "bolsa"
+      }
+    ],
+    "obs": "Registro de demostración",
+    "observado": null,
+    "proveedor": "Electro Demo",
+    "proyectoId": "Pdemo1my07clrf",
+    "qrId": "QR-MY1KL43DA81",
+    "quien": "REPOSICION",
+    "tipo": "COMPRA",
+    "tipoDoc": "Factura",
+    "total": 83
+  },
+  {
+    "actualizadoEn": "2026-12-24T13:00:56.412Z",
+    "actualizadoPor": "u_propietario",
+    "codigo": "SC-DEMO-001/G4-EM",
+    "creadoEn": "2026-12-24T13:00:56.412Z",
+    "creadoPor": "u_propietario",
+    "demo": true,
+    "destinoT": "Calle de ejemplo 12, zona Equipetrol, Santa Cruz de la Sierra",
+    "estado": "ORDEN",
+    "extra": 0,
+    "fecha": "2026-12-25",
+    "flete": 90,
+    "historial": [
+      {
+        "f": "2026-12-25T09:20:00",
+        "por": "u_propietario",
+        "t": "Registrado"
+      }
+    ],
+    "hora": "14:00",
+    "id": "GAS-MY1KL6N09EM",
+    "items": [
+      {
+        "cant": 1,
+        "cod": "EQ-02",
+        "desc": "Inversor string",
+        "precio": null,
+        "spec": "5 kW, en su caja original",
+        "u": "u"
+      }
+    ],
+    "km": 14,
+    "momento": "ENTREGA",
+    "obs": "Registro de demostración",
+    "observado": null,
+    "origenT": "Almacén de ejemplo, Parque Industrial, Santa Cruz de la Sierra",
+    "placa": "DEMO-002",
+    "proveedor": "Transportes Demo",
+    "proyectoId": "Pdemo1my07clrf",
+    "qrId": "QR-MY1KL4XZBKU",
+    "quien": "DIRECTO",
+    "tipo": "TRANSPORTE",
+    "total": 90,
+    "vehiculo": "Camioneta",
+    "viaje": "Ida"
+  },
+  {
+    "actualizadoEn": "2026-12-24T13:00:57.474Z",
+    "actualizadoPor": "u_propietario",
+    "codigo": "SC-DEMO-001/G5-BC",
+    "creadoEn": "2026-12-24T13:00:57.474Z",
+    "creadoPor": "u_propietario",
+    "demo": true,
+    "doc": "NE-15",
+    "entrego": "Pedro Demo",
+    "estado": "REGISTRADO",
+    "etapa": 9,
+    "fecha": "2026-12-23",
+    "historial": [
+      {
+        "f": "2026-12-23T09:20:00",
+        "por": "u_propietario",
+        "t": "Registrado"
+      }
+    ],
+    "id": "GAS-MY1KL6N1MBC",
+    "items": [
+      {
+        "cant": 2,
+        "cod": "CO-01",
+        "desc": "Precinto UV",
+        "precio": null,
+        "spec": "Negro, resistente a UV",
+        "u": "u"
+      }
+    ],
+    "obs": "Registro de demostración",
+    "observado": null,
+    "origen": "ALMACEN",
+    "proyectoId": "Pdemo1my07clrf",
+    "tipo": "USO",
+    "total": 0
+  },
+  {
+    "actualizadoEn": "2026-12-24T13:00:57.976Z",
+    "actualizadoPor": "u_propietario",
+    "codigo": "SC-DEMO-003/G1-ZR",
+    "creadoEn": "2026-12-24T13:00:57.976Z",
+    "creadoPor": "u_propietario",
+    "demo": true,
+    "destino": "OBRA",
+    "doc": "F-2230",
+    "estado": "OBSERVADO",
+    "fecha": "2026-12-23",
+    "historial": [
+      {
+        "f": "2026-12-23T09:20:00",
+        "por": "u_propietario",
+        "t": "Registrado"
+      }
+    ],
+    "id": "GAS-MY1KL7MRHZR",
+    "items": [
+      {
+        "cant": 3,
+        "cod": "",
+        "desc": "Disco de corte 4 1/2",
+        "precio": 15,
+        "spec": "Para metal, 1 mm",
+        "u": "pza"
+      }
+    ],
+    "obs": "Registro de demostración",
+    "observado": {
+      "fecha": "2026-12-24",
+      "motivo": "No se lee el monto en la factura. Por favor, envíe otra foto.",
+      "por": "u_propietario"
+    },
+    "proveedor": "Ferretería Demo",
+    "proyectoId": "Pdemo3my07cmrk",
+    "qrId": "QR-MY1KL7I7AHG",
+    "quien": "REPOSICION",
+    "tipo": "COMPRA",
+    "tipoDoc": "Factura",
+    "total": 45
+  },
+  {
+    "actualizadoEn": "2026-12-24T13:00:59.328Z",
+    "actualizadoPor": "u_propietario",
+    "codigo": "SC-DEMO-004/G1-L4",
+    "creadoEn": "2026-12-24T13:00:59.328Z",
+    "creadoPor": "u_propietario",
+    "demo": true,
+    "destino": "OBRA",
+    "doc": "F-3310",
+    "estado": "ENVIADO",
+    "fecha": "2026-12-24",
+    "historial": [
+      {
+        "f": "2026-12-24T09:20:00",
+        "por": "u_propietario",
+        "t": "Registrado"
+      }
+    ],
+    "id": "GAS-MY1KL82UNL4",
+    "items": [
+      {
+        "cant": 2,
+        "cod": "",
+        "desc": "Sellador de poliuretano",
+        "precio": 48,
+        "spec": "310 ml, gris, exterior",
+        "u": "tubo"
+      }
+    ],
+    "obs": "Registro de demostración",
+    "observado": null,
+    "proveedor": "Electro Demo",
+    "proyectoId": "Pdemo4my07cmxm",
+    "qrId": "QR-MY1KL7VGIC7",
+    "quien": "REPOSICION",
+    "tipo": "COMPRA",
+    "tipoDoc": "Factura",
+    "total": 96
+  },
+  {
+    "actualizadoEn": "2026-12-24T13:00:59.523Z",
+    "actualizadoPor": "u_propietario",
+    "codigo": "SC-DEMO-004/G2-6G",
+    "creadoEn": "2026-12-24T13:00:59.523Z",
+    "creadoPor": "u_propietario",
+    "demo": true,
+    "destino": "OBRA",
+    "doc": "R-77",
+    "estado": "ENVIADO",
+    "fecha": "2026-12-24",
+    "historial": [
+      {
+        "f": "2026-12-24T09:20:00",
+        "por": "u_propietario",
+        "t": "Registrado"
+      }
+    ],
+    "id": "GAS-MY1KL8W4I6G",
+    "items": [
+      {
+        "cant": 20,
+        "cod": "",
+        "desc": "Terminales de compresión 6 mm²",
+        "precio": 2.5,
+        "spec": "Cobre estañado",
+        "u": "pza"
+      }
+    ],
+    "obs": "Registro de demostración",
+    "observado": null,
+    "proveedor": "Electro Demo",
+    "proyectoId": "Pdemo4my07cmxm",
+    "qrId": "QR-MY1KL7VGIC7",
+    "quien": "REPOSICION",
+    "tipo": "COMPRA",
+    "tipoDoc": "Recibo",
+    "total": 50
+  },
+  {
+    "actualizadoEn": "2026-12-24T13:00:59.869Z",
+    "actualizadoPor": "u_propietario",
+    "codigo": "SC-DEMO-004/G3-9G",
+    "creadoEn": "2026-12-24T13:00:59.869Z",
+    "creadoPor": "u_propietario",
+    "demo": true,
+    "destinoT": "Avenida de ejemplo 230, Montero",
+    "entrega": {
+      "detalle": "",
+      "doc": "P-04",
+      "estado": "Completa y sin daños",
+      "fecha": "2026-12-24",
+      "hora": "11:20",
+      "motivo": "",
+      "recibio": "Pedro Demo"
+    },
+    "estado": "ENVIADO",
+    "extra": 20,
+    "fecha": "2026-12-24",
+    "flete": 180,
+    "historial": [
+      {
+        "f": "2026-12-24T09:20:00",
+        "por": "u_propietario",
+        "t": "Registrado"
+      }
+    ],
+    "hora": "07:30",
+    "id": "GAS-MY1KL91HB9G",
+    "items": [
+      {
+        "cant": 1,
+        "cod": "",
+        "desc": "Herramientas y escaleras",
+        "precio": null,
+        "spec": "Retiro de obra",
+        "u": "viaje"
+      }
+    ],
+    "km": 118,
+    "momento": "ENTREGA",
+    "obs": "Registro de demostración",
+    "observado": null,
+    "origenT": "Almacén de ejemplo, Parque Industrial, Santa Cruz de la Sierra",
+    "proveedor": "Carla Demo",
+    "proyectoId": "Pdemo4my07cmxm",
+    "qrId": "QR-MY1KL7VGIC7",
+    "quien": "REPOSICION",
+    "tipo": "TRANSPORTE",
+    "total": 200,
+    "vehiculo": "Camioneta propia",
+    "viaje": "Ida y vuelta"
+  }
+]

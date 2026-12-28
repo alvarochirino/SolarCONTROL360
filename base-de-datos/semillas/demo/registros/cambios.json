@@ -1,0 +1,221 @@
+[
+  {
+    "actualizadoEn": "2026-12-23T14:02:35.894Z",
+    "actualizadoPor": "u_propietario",
+    "afecta": "No",
+    "codigo": "SC-DEMO-001/OC1",
+    "creadoEn": "2026-12-23T14:02:35.894Z",
+    "creadoPor": "u_propietario",
+    "desc": "El recorrido DC real es de 22 m y el proyecto indicaba 15 m.",
+    "historial": [
+      {
+        "fecha": "2026-12-09",
+        "paso": 1,
+        "por": "u_propietario"
+      },
+      {
+        "fecha": "2026-12-10",
+        "paso": 2,
+        "por": "u_propietario"
+      }
+    ],
+    "id": "OC-MY07CMHTO8N",
+    "impCron": 0,
+    "impTec": "La caída de tensión DC se mantiene bajo el criterio.",
+    "items": [],
+    "justifica": "La canalización rodea el patio para no cruzar el acceso.",
+    "paso": 2,
+    "proyectoId": "Pdemo1my07clrf",
+    "reg": "No",
+    "responsable": "Marcelo Demo",
+    "solucion": "Aumentar conduit y cable solar en el tramo exterior.",
+    "tipo": "Cambio de recorrido de cables"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.383Z",
+    "actualizadoPor": "u_propietario",
+    "afecta": "No",
+    "codigo": "SC-DEMO-003/OC1",
+    "creadoEn": "2026-12-23T14:02:36.383Z",
+    "creadoPor": "u_propietario",
+    "desc": "El recorrido DC real es de 14 m y el proyecto indicaba 12 m.",
+    "historial": [
+      {
+        "fecha": "2026-12-17",
+        "paso": 1,
+        "por": "u_propietario"
+      }
+    ],
+    "id": "OC-MY07CMVDDG0",
+    "items": [],
+    "justifica": "La canalización rodea el patio para no cruzar el acceso.",
+    "paso": 1,
+    "proyectoId": "Pdemo3my07cmrk",
+    "reg": "No",
+    "responsable": "Marcelo Demo",
+    "solucion": "Aumentar conduit y cable solar en el tramo exterior.",
+    "tipo": "Cambio de recorrido de cables"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.831Z",
+    "actualizadoPor": "u_propietario",
+    "afecta": "Sí",
+    "aprobReg": {
+      "fecha": "2026-12-08",
+      "ref": "CRE-DEMO-OC4"
+    },
+    "aprobTec": {
+      "fecha": "2026-12-07",
+      "nombre": "Rosa Demo",
+      "por": "u_propietario",
+      "registro": "RNI-DEMO"
+    },
+    "cierre": "Plano y memoria actualizados.",
+    "codigo": "SC-DEMO-004/OC1",
+    "creadoEn": "2026-12-23T14:02:36.831Z",
+    "creadoPor": "u_propietario",
+    "desc": "El recorrido DC real es de 19 m y el proyecto indicaba 16 m.",
+    "ejecucion": "Tramo adicional instalado.",
+    "historial": [
+      {
+        "fecha": "2026-12-02",
+        "paso": 1,
+        "por": "u_propietario"
+      },
+      {
+        "fecha": "2026-12-03",
+        "paso": 2,
+        "por": "u_propietario"
+      },
+      {
+        "fecha": "2026-12-04",
+        "paso": 3,
+        "por": "u_propietario"
+      },
+      {
+        "fecha": "2026-12-05",
+        "paso": 4,
+        "por": "u_propietario"
+      },
+      {
+        "fecha": "2026-12-06",
+        "paso": 5,
+        "por": "u_propietario"
+      },
+      {
+        "fecha": "2026-12-07",
+        "paso": 6,
+        "por": "u_propietario"
+      },
+      {
+        "fecha": "2026-12-08",
+        "paso": 7,
+        "por": "u_propietario"
+      },
+      {
+        "fecha": "2026-12-09",
+        "paso": 8,
+        "por": "u_propietario"
+      }
+    ],
+    "id": "OC-MY07CN7UY8N",
+    "impCron": 0,
+    "impEco": 36,
+    "impTec": "La caída de tensión DC se mantiene bajo el criterio.",
+    "items": [
+      {
+        "cant": 3,
+        "cod": "CA-01",
+        "desc": "Tubo conduit DC"
+      }
+    ],
+    "justifica": "La canalización rodea el patio para no cruzar el acceso.",
+    "paga": "ARQPLAN Solar",
+    "paso": 8,
+    "proyectoId": "Pdemo4my07cmxm",
+    "reg": "Sí",
+    "responsable": "Marcelo Demo",
+    "revision": "Diseño revisado y conforme.",
+    "solucion": "Aumentar conduit y cable solar en el tramo exterior.",
+    "tipo": "Cambio de recorrido de cables"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:37.797Z",
+    "actualizadoPor": "u_propietario",
+    "afecta": "Sí",
+    "aprobTec": {
+      "fecha": "2026-10-17",
+      "nombre": "Rosa Demo",
+      "por": "u_propietario",
+      "registro": "RNI-DEMO"
+    },
+    "cierre": "Plano y memoria actualizados.",
+    "codigo": "SC-DEMO-005/OC1",
+    "creadoEn": "2026-12-23T14:02:37.797Z",
+    "creadoPor": "u_propietario",
+    "desc": "El recorrido DC real es de 14 m y el proyecto indicaba 14 m.",
+    "ejecucion": "Tramo adicional instalado.",
+    "historial": [
+      {
+        "fecha": "2026-10-12",
+        "paso": 1,
+        "por": "u_propietario"
+      },
+      {
+        "fecha": "2026-10-13",
+        "paso": 2,
+        "por": "u_propietario"
+      },
+      {
+        "fecha": "2026-10-14",
+        "paso": 3,
+        "por": "u_propietario"
+      },
+      {
+        "fecha": "2026-10-15",
+        "paso": 4,
+        "por": "u_propietario"
+      },
+      {
+        "fecha": "2026-10-16",
+        "paso": 5,
+        "por": "u_propietario"
+      },
+      {
+        "fecha": "2026-10-17",
+        "paso": 6,
+        "por": "u_propietario"
+      },
+      {
+        "fecha": "2026-10-18",
+        "paso": 7,
+        "por": "u_propietario"
+      },
+      {
+        "fecha": "2026-10-19",
+        "paso": 8,
+        "por": "u_propietario"
+      }
+    ],
+    "id": "OC-MY07CNYOI77",
+    "impCron": 0,
+    "impEco": 36,
+    "impTec": "La caída de tensión DC se mantiene bajo el criterio.",
+    "items": [
+      {
+        "cant": 3,
+        "cod": "CA-01",
+        "desc": "Tubo conduit DC"
+      }
+    ],
+    "justifica": "La canalización rodea el patio para no cruzar el acceso.",
+    "paga": "ARQPLAN Solar",
+    "paso": 8,
+    "proyectoId": "Pdemo5my07cnp8",
+    "reg": "No",
+    "responsable": "Marcelo Demo",
+    "revision": "Diseño revisado y conforme.",
+    "solucion": "Aumentar conduit y cable solar en el tramo exterior.",
+    "tipo": "Cambio de recorrido de cables"
+  }
+]

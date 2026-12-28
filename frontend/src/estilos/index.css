@@ -1,0 +1,11 @@
+/* El orden importa: las reglas de abajo pueden ajustar a las de arriba. */
+@import "./base.css";
+@import "./marco.css";
+@import "./modulo-solar.css";
+@import "./secciones.css";
+@import "./dialogo.css";
+@import "./acceso.css";
+@import "./noticias.css";
+@import "./app-de-campo.css";
+@import "./gastos-y-pagos.css";
+@import "./predimensionador.css";

@@ -1,0 +1,1486 @@
+[
+  {
+    "actualizadoEn": "2026-12-23T14:02:35.680Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:35.680Z",
+    "creadoPor": "u_propietario",
+    "estado": "Recibido",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-12-01",
+    "fechaRec": "2026-12-18",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-18",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-11"
+      }
+    ],
+    "id": "EQP-MY07CMCGG3O",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo1my07clrf",
+    "serie": "DEMO1-PV-001",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 1"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:35.681Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:35.681Z",
+    "creadoPor": "u_propietario",
+    "estado": "Recibido",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-12-01",
+    "fechaRec": "2026-12-18",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-18",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-11"
+      }
+    ],
+    "id": "EQP-MY07CMCHA61",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo1my07clrf",
+    "serie": "DEMO1-PV-002",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 1"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:35.682Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:35.682Z",
+    "creadoPor": "u_propietario",
+    "estado": "Recibido",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-12-01",
+    "fechaRec": "2026-12-18",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-18",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-11"
+      }
+    ],
+    "id": "EQP-MY07CMCI3IT",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo1my07clrf",
+    "serie": "DEMO1-PV-003",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 1"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:35.683Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:35.683Z",
+    "creadoPor": "u_propietario",
+    "estado": "Recibido",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-12-01",
+    "fechaRec": "2026-12-18",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-18",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-11"
+      }
+    ],
+    "id": "EQP-MY07CMCJ038",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo1my07clrf",
+    "serie": "DEMO1-PV-004",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 1"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:35.684Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:35.684Z",
+    "creadoPor": "u_propietario",
+    "estado": "Recibido",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-12-01",
+    "fechaRec": "2026-12-18",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-18",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-11"
+      }
+    ],
+    "id": "EQP-MY07CMCK2J8",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo1my07clrf",
+    "serie": "DEMO1-PV-006",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 2"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:35.684Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:35.684Z",
+    "creadoPor": "u_propietario",
+    "estado": "Recibido",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-12-01",
+    "fechaRec": "2026-12-18",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-18",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-11"
+      }
+    ],
+    "id": "EQP-MY07CMCKR5L",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo1my07clrf",
+    "serie": "DEMO1-PV-005",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 1"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:35.685Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:35.685Z",
+    "creadoPor": "u_propietario",
+    "estado": "Recibido",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-12-01",
+    "fechaRec": "2026-12-18",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-18",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-11"
+      }
+    ],
+    "id": "EQP-MY07CMCLJZE",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo1my07clrf",
+    "serie": "DEMO1-PV-007",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 2"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:35.686Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:35.686Z",
+    "creadoPor": "u_propietario",
+    "estado": "Recibido",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-12-01",
+    "fechaRec": "2026-12-18",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-18",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-11"
+      }
+    ],
+    "id": "EQP-MY07CMCM2SB",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo1my07clrf",
+    "serie": "DEMO1-PV-009",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 2"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:35.686Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:35.686Z",
+    "creadoPor": "u_propietario",
+    "estado": "Recibido",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-12-01",
+    "fechaRec": "2026-12-18",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-18",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-11"
+      }
+    ],
+    "id": "EQP-MY07CMCM9MS",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo1my07clrf",
+    "serie": "DEMO1-PV-008",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 2"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:35.687Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:35.687Z",
+    "creadoPor": "u_propietario",
+    "estado": "Recibido",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-12-01",
+    "fechaRec": "2026-12-18",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-18",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-11"
+      }
+    ],
+    "id": "EQP-MY07CMCNQE7",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo1my07clrf",
+    "serie": "DEMO1-PV-010",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 2"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:35.688Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:35.688Z",
+    "creadoPor": "u_propietario",
+    "estado": "Recibido",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-12-01",
+    "fechaRec": "2026-12-18",
+    "garantia": 60,
+    "historial": [
+      {
+        "f": "2026-12-18",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-11"
+      }
+    ],
+    "id": "EQP-MY07CMCOBAD",
+    "marca": "Genérica",
+    "modelo": "5 kW",
+    "potencia": "5 kW",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo1my07clrf",
+    "serie": "DEMO1-INV-001",
+    "tipo": "Inversor",
+    "ubicacion": "Garaje"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:35.688Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:35.688Z",
+    "creadoPor": "u_propietario",
+    "estado": "Recibido",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-12-01",
+    "fechaRec": "2026-12-18",
+    "garantia": 24,
+    "historial": [
+      {
+        "f": "2026-12-18",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-11"
+      }
+    ],
+    "id": "EQP-MY07CMCOYNW",
+    "marca": "Genérica",
+    "modelo": "Inteligente bidireccional",
+    "potencia": "",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo1my07clrf",
+    "serie": "DEMO1-MED-001",
+    "tipo": "Medidor",
+    "ubicacion": "Garaje"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.356Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.356Z",
+    "creadoPor": "u_propietario",
+    "estado": "Recibido",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-12-09",
+    "fechaRec": "2026-12-23",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-23",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-31"
+      }
+    ],
+    "id": "EQP-MY07CMV8K4R",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo3my07cmrk",
+    "serie": "DEMO3-PV-001",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 1"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.357Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.357Z",
+    "creadoPor": "u_propietario",
+    "estado": "Recibido",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-12-09",
+    "fechaRec": "2026-12-23",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-23",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-31"
+      }
+    ],
+    "id": "EQP-MY07CMV9KN4",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo3my07cmrk",
+    "serie": "DEMO3-PV-002",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 1"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.357Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.357Z",
+    "creadoPor": "u_propietario",
+    "estado": "Recibido",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-12-09",
+    "fechaRec": "2026-12-23",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-23",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-31"
+      }
+    ],
+    "id": "EQP-MY07CMV9M15",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo3my07cmrk",
+    "serie": "DEMO3-PV-003",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 1"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.358Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.358Z",
+    "creadoPor": "u_propietario",
+    "estado": "Recibido",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-12-09",
+    "fechaRec": "2026-12-23",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-23",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-31"
+      }
+    ],
+    "id": "EQP-MY07CMVAF57",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo3my07cmrk",
+    "serie": "DEMO3-PV-004",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 2"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.359Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.359Z",
+    "creadoPor": "u_propietario",
+    "estado": "Recibido",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-12-09",
+    "fechaRec": "2026-12-23",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-23",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-31"
+      }
+    ],
+    "id": "EQP-MY07CMVBCSR",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo3my07cmrk",
+    "serie": "DEMO3-PV-005",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 2"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.360Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.360Z",
+    "creadoPor": "u_propietario",
+    "estado": "Recibido",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-12-09",
+    "fechaRec": "2026-12-23",
+    "garantia": 60,
+    "historial": [
+      {
+        "f": "2026-12-23",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-31"
+      }
+    ],
+    "id": "EQP-MY07CMVC62Q",
+    "marca": "Genérica",
+    "modelo": "3 kW",
+    "potencia": "3 kW",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo3my07cmrk",
+    "serie": "DEMO3-INV-001",
+    "tipo": "Inversor",
+    "ubicacion": "Garaje"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.360Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.360Z",
+    "creadoPor": "u_propietario",
+    "estado": "Recibido",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-12-09",
+    "fechaRec": "2026-12-23",
+    "garantia": 24,
+    "historial": [
+      {
+        "f": "2026-12-23",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-31"
+      }
+    ],
+    "id": "EQP-MY07CMVCHMO",
+    "marca": "Genérica",
+    "modelo": "Inteligente bidireccional",
+    "potencia": "",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo3my07cmrk",
+    "serie": "DEMO3-MED-001",
+    "tipo": "Medidor",
+    "ubicacion": "Garaje"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.647Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.647Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-11-24",
+    "fechaRec": "2026-12-11",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-11",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-41"
+      },
+      {
+        "f": "2026-12-16",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CN3BQKU",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo4my07cmxm",
+    "serie": "DEMO4-PV-001",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 1"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.648Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.648Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-11-24",
+    "fechaRec": "2026-12-11",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-11",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-41"
+      },
+      {
+        "f": "2026-12-16",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CN3C5XB",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo4my07cmxm",
+    "serie": "DEMO4-PV-002",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 1"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.649Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.649Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-11-24",
+    "fechaRec": "2026-12-11",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-11",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-41"
+      },
+      {
+        "f": "2026-12-16",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CN3DNUE",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo4my07cmxm",
+    "serie": "DEMO4-PV-003",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 1"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.650Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.650Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-11-24",
+    "fechaRec": "2026-12-11",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-11",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-41"
+      },
+      {
+        "f": "2026-12-16",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CN3E4WY",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo4my07cmxm",
+    "serie": "DEMO4-PV-004",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 1"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.650Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.650Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-11-24",
+    "fechaRec": "2026-12-11",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-11",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-41"
+      },
+      {
+        "f": "2026-12-16",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CN3EIJ8",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo4my07cmxm",
+    "serie": "DEMO4-PV-005",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 1"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.651Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.651Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-11-24",
+    "fechaRec": "2026-12-11",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-11",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-41"
+      },
+      {
+        "f": "2026-12-16",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CN3F5NE",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo4my07cmxm",
+    "serie": "DEMO4-PV-006",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 1"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.652Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.652Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-11-24",
+    "fechaRec": "2026-12-11",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-11",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-41"
+      },
+      {
+        "f": "2026-12-16",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CN3GR9Q",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo4my07cmxm",
+    "serie": "DEMO4-PV-008",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 2"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.652Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.652Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-11-24",
+    "fechaRec": "2026-12-11",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-11",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-41"
+      },
+      {
+        "f": "2026-12-16",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CN3GTXV",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo4my07cmxm",
+    "serie": "DEMO4-PV-007",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 2"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.653Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.653Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-11-24",
+    "fechaRec": "2026-12-11",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-11",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-41"
+      },
+      {
+        "f": "2026-12-16",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CN3H8JH",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo4my07cmxm",
+    "serie": "DEMO4-PV-010",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 2"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.653Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.653Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-11-24",
+    "fechaRec": "2026-12-11",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-11",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-41"
+      },
+      {
+        "f": "2026-12-16",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CN3HDY4",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo4my07cmxm",
+    "serie": "DEMO4-PV-009",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 2"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.654Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.654Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-11-24",
+    "fechaRec": "2026-12-11",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-11",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-41"
+      },
+      {
+        "f": "2026-12-16",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CN3I6LH",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo4my07cmxm",
+    "serie": "DEMO4-PV-011",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 2"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.654Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.654Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-11-24",
+    "fechaRec": "2026-12-11",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-12-11",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-41"
+      },
+      {
+        "f": "2026-12-16",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CN3IW94",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo4my07cmxm",
+    "serie": "DEMO4-PV-012",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 2"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.655Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.655Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-11-24",
+    "fechaRec": "2026-12-11",
+    "garantia": 60,
+    "historial": [
+      {
+        "f": "2026-12-11",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-41"
+      },
+      {
+        "f": "2026-12-16",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CN3JJWC",
+    "marca": "Genérica",
+    "modelo": "6 kW",
+    "potencia": "6 kW",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo4my07cmxm",
+    "serie": "DEMO4-INV-001",
+    "tipo": "Inversor",
+    "ubicacion": "Garaje"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.656Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:36.656Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-11-24",
+    "fechaRec": "2026-12-11",
+    "garantia": 24,
+    "historial": [
+      {
+        "f": "2026-12-11",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-41"
+      },
+      {
+        "f": "2026-12-16",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CN3KBJ2",
+    "marca": "Genérica",
+    "modelo": "Inteligente bidireccional",
+    "potencia": "",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo4my07cmxm",
+    "serie": "DEMO4-MED-001",
+    "tipo": "Medidor",
+    "ubicacion": "Garaje"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.656Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "5 kWh",
+    "creadoEn": "2026-12-23T14:02:36.656Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-11-24",
+    "fechaRec": "2026-12-11",
+    "garantia": 120,
+    "historial": [
+      {
+        "f": "2026-12-11",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-41"
+      },
+      {
+        "f": "2026-12-16",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CN3KXRS",
+    "marca": "Genérica",
+    "modelo": "LFP 5 kWh",
+    "potencia": "",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo4my07cmxm",
+    "serie": "DEMO4-BAT-001",
+    "tipo": "Batería",
+    "ubicacion": "Garaje"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:37.627Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:37.627Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-10-04",
+    "fechaRec": "2026-10-21",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-10-21",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-51"
+      },
+      {
+        "f": "2026-10-26",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CNUJ9KD",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo5my07cnp8",
+    "serie": "DEMO5-PV-001",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 1"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:37.628Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:37.628Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-10-04",
+    "fechaRec": "2026-10-21",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-10-21",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-51"
+      },
+      {
+        "f": "2026-10-26",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CNUKR1T",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo5my07cnp8",
+    "serie": "DEMO5-PV-002",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 1"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:37.629Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:37.629Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-10-04",
+    "fechaRec": "2026-10-21",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-10-21",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-51"
+      },
+      {
+        "f": "2026-10-26",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CNUL3SP",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo5my07cnp8",
+    "serie": "DEMO5-PV-003",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 1"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:37.630Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:37.630Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-10-04",
+    "fechaRec": "2026-10-21",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-10-21",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-51"
+      },
+      {
+        "f": "2026-10-26",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CNUM48B",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo5my07cnp8",
+    "serie": "DEMO5-PV-004",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 1"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:37.631Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:37.631Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-10-04",
+    "fechaRec": "2026-10-21",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-10-21",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-51"
+      },
+      {
+        "f": "2026-10-26",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CNUNS3C",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo5my07cnp8",
+    "serie": "DEMO5-PV-005",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 2"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:37.632Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:37.632Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-10-04",
+    "fechaRec": "2026-10-21",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-10-21",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-51"
+      },
+      {
+        "f": "2026-10-26",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CNUOB5S",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo5my07cnp8",
+    "serie": "DEMO5-PV-006",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 2"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:37.632Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:37.632Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-10-04",
+    "fechaRec": "2026-10-21",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-10-21",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-51"
+      },
+      {
+        "f": "2026-10-26",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CNUOH6D",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo5my07cnp8",
+    "serie": "DEMO5-PV-007",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 2"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:37.633Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:37.633Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-10-04",
+    "fechaRec": "2026-10-21",
+    "garantia": 144,
+    "historial": [
+      {
+        "f": "2026-10-21",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-51"
+      },
+      {
+        "f": "2026-10-26",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CNUPZN5",
+    "marca": "Genérica",
+    "modelo": "550 Wp",
+    "potencia": "550 W",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo5my07cnp8",
+    "serie": "DEMO5-PV-008",
+    "tipo": "Panel solar",
+    "ubicacion": "Techo, fila 2"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:37.634Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:37.634Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-10-04",
+    "fechaRec": "2026-10-21",
+    "garantia": 60,
+    "historial": [
+      {
+        "f": "2026-10-21",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-51"
+      },
+      {
+        "f": "2026-10-26",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CNUQE2Z",
+    "marca": "Genérica",
+    "modelo": "5 kW",
+    "potencia": "5 kW",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo5my07cnp8",
+    "serie": "DEMO5-INV-001",
+    "tipo": "Inversor",
+    "ubicacion": "Garaje"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:37.636Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "5 kWh",
+    "creadoEn": "2026-12-23T14:02:37.636Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-10-04",
+    "fechaRec": "2026-10-21",
+    "garantia": 120,
+    "historial": [
+      {
+        "f": "2026-10-21",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-51"
+      },
+      {
+        "f": "2026-10-26",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CNUS0PQ",
+    "marca": "Genérica",
+    "modelo": "LFP 5 kWh",
+    "potencia": "",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo5my07cnp8",
+    "serie": "DEMO5-BAT-001",
+    "tipo": "Batería",
+    "ubicacion": "Garaje"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:37.637Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "5 kWh",
+    "creadoEn": "2026-12-23T14:02:37.637Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-10-04",
+    "fechaRec": "2026-10-21",
+    "garantia": 120,
+    "historial": [
+      {
+        "f": "2026-10-21",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-51"
+      },
+      {
+        "f": "2026-10-26",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CNUT7RH",
+    "marca": "Genérica",
+    "modelo": "LFP 5 kWh",
+    "potencia": "",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo5my07cnp8",
+    "serie": "DEMO5-BAT-003",
+    "tipo": "Batería",
+    "ubicacion": "Garaje"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:37.637Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "5 kWh",
+    "creadoEn": "2026-12-23T14:02:37.637Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-10-04",
+    "fechaRec": "2026-10-21",
+    "garantia": 120,
+    "historial": [
+      {
+        "f": "2026-10-21",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-51"
+      },
+      {
+        "f": "2026-10-26",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CNUTANA",
+    "marca": "Genérica",
+    "modelo": "LFP 5 kWh",
+    "potencia": "",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo5my07cnp8",
+    "serie": "DEMO5-BAT-002",
+    "tipo": "Batería",
+    "ubicacion": "Garaje"
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:37.638Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-23T14:02:37.638Z",
+    "creadoPor": "u_propietario",
+    "estado": "Instalado",
+    "fabricante": "Fabricante Demo",
+    "fechaFab": "2026-10-04",
+    "fechaRec": "2026-10-21",
+    "garantia": 24,
+    "historial": [
+      {
+        "f": "2026-10-21",
+        "por": "u_propietario",
+        "t": "Recibido con F-DEMO-51"
+      },
+      {
+        "f": "2026-10-26",
+        "por": "u_propietario",
+        "t": "Instalado"
+      }
+    ],
+    "id": "EQP-MY07CNUUR5Z",
+    "marca": "Genérica",
+    "modelo": "Inteligente bidireccional",
+    "potencia": "",
+    "proveedor": "Proveedor Demo A",
+    "proyectoId": "Pdemo5my07cnp8",
+    "serie": "DEMO5-MED-001",
+    "tipo": "Medidor",
+    "ubicacion": "Garaje"
+  },
+  {
+    "actualizadoEn": "2026-12-24T12:43:44.905Z",
+    "actualizadoPor": "u_propietario",
+    "capacidad": "",
+    "creadoEn": "2026-12-24T12:43:44.905Z",
+    "creadoPor": "u_propietario",
+    "estado": "Recibido",
+    "fabricante": "",
+    "fechaFab": "",
+    "fechaRec": "2026-12-24",
+    "garantia": null,
+    "historial": [
+      {
+        "f": "2026-12-24",
+        "por": "u_propietario",
+        "t": "Recibido"
+      }
+    ],
+    "id": "EQP-MY1JZ2P4YW2",
+    "marca": "Huawei",
+    "modelo": "l25",
+    "potencia": "",
+    "proveedor": "",
+    "proyectoId": "Pdemo3my07cmrk",
+    "serie": "545454",
+    "tipo": "Inversor",
+    "ubicacion": ""
+  }
+]

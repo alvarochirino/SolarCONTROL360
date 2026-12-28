@@ -1,0 +1,135 @@
+/* Base */
+:root,
+:root[data-theme] {
+  color-scheme: light;
+  --az: #12304f;
+  --az2: #1d4a75;
+  --ve: #237a49;
+  --ve2: #36a566;
+  --sol: #dff1e5;
+  --gr: #5b6b7a;
+  --li: #d5dde3;
+  --fo: #f3f6f8;
+  --ro: #c62828;
+  --ink: #17222d;
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+html {
+  scroll-padding-top: 120px;
+}
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font:
+    16px/1.5 Barlow,
+    "Segoe UI",
+    sans-serif;
+  overflow-x: clip;
+}
+h1,
+h2,
+h3,
+.cifra {
+  font-family: "Barlow Semi Condensed", Barlow, sans-serif;
+  line-height: 1.1;
+  margin: 0;
+  color: var(--az);
+}
+h1 {
+  font-size: 34px;
+}
+h2 {
+  font-size: 24px;
+}
+h3 {
+  font-size: 19px;
+  margin: 24px 0 8px;
+}
+h3 small {
+  color: var(--gr);
+  font-size: 15px;
+  font-weight: 600;
+}
+p {
+  margin: 8px 0;
+  max-width: 72ch;
+}
+a {
+  color: var(--az2);
+}
+small {
+  color: var(--gr);
+  font-size: 14px;
+}
+code {
+  overflow-wrap: anywhere;
+  font-size: 14px;
+}
+.pre {
+  white-space: pre-line;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+:focus-visible {
+  outline: 3px solid var(--ve2);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+.b {
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1.5px solid var(--az);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--az);
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.b:hover {
+  background: var(--fo);
+}
+.b.pri {
+  background: var(--ve);
+  border-color: var(--ve);
+  color: #fff;
+}
+.b.pri:hover {
+  background: #1b643b;
+}
+.b.chico {
+  min-height: 40px;
+  padding: 5px 12px;
+  font-size: 15px;
+}
+.b:disabled {
+  opacity: 0.5;
+}
+.b.claro {
+  background: #fff;
+  border-color: #fff;
+}
+.bots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}

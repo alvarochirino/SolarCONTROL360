@@ -1,0 +1,114 @@
+[
+  {
+    "ci": "DEMO-C1",
+    "demo": true,
+    "en": "2026-12-23T14:02:34.924Z",
+    "por": "u_propietario",
+    "tipo": "cliente",
+    "id": "C-Pdemo1my07clrf"
+  },
+  {
+    "ci": "DEMO-C2",
+    "demo": true,
+    "en": "2026-12-23T14:02:36.087Z",
+    "por": "u_propietario",
+    "tipo": "cliente",
+    "id": "C-Pdemo2my07cmnr"
+  },
+  {
+    "ci": "DEMO-C3",
+    "demo": true,
+    "en": "2026-12-23T14:02:36.224Z",
+    "por": "u_propietario",
+    "tipo": "cliente",
+    "id": "C-Pdemo3my07cmrk"
+  },
+  {
+    "ci": "DEMO-C4",
+    "demo": true,
+    "en": "2026-12-23T14:02:36.442Z",
+    "por": "u_propietario",
+    "tipo": "cliente",
+    "id": "C-Pdemo4my07cmxm"
+  },
+  {
+    "ci": "DEMO-C5",
+    "demo": true,
+    "en": "2026-12-23T14:02:37.436Z",
+    "por": "u_propietario",
+    "tipo": "cliente",
+    "id": "C-Pdemo5my07cnp8"
+  },
+  {
+    "ci": "DEMO-C6",
+    "demo": true,
+    "en": "2026-12-23T14:02:38.442Z",
+    "por": "u_propietario",
+    "tipo": "cliente",
+    "id": "C-Pdemo6my07coh6"
+  },
+  {
+    "ci": "DEMO-001",
+    "demo": true,
+    "en": "2026-12-23T14:02:34.888Z",
+    "por": "u_propietario",
+    "tipo": "personal",
+    "id": "PER-MY07CLQG44K"
+  },
+  {
+    "ci": "DEMO-002",
+    "demo": true,
+    "en": "2026-12-23T14:02:34.899Z",
+    "por": "u_propietario",
+    "tipo": "personal",
+    "id": "PER-MY07CLQR3G9"
+  },
+  {
+    "ci": "DEMO-003",
+    "demo": true,
+    "en": "2026-12-23T14:02:34.901Z",
+    "por": "u_propietario",
+    "tipo": "personal",
+    "id": "PER-MY07CLQT4K7"
+  },
+  {
+    "ci": "DEMO-004",
+    "demo": true,
+    "en": "2026-12-23T14:02:34.902Z",
+    "por": "u_propietario",
+    "tipo": "personal",
+    "id": "PER-MY07CLQU8RI"
+  },
+  {
+    "ci": "DEMO-005",
+    "demo": true,
+    "en": "2026-12-23T14:02:34.903Z",
+    "por": "u_propietario",
+    "tipo": "personal",
+    "id": "PER-MY07CLQVX5E"
+  },
+  {
+    "ci": "DEMO-006",
+    "demo": true,
+    "en": "2026-12-23T14:02:34.904Z",
+    "por": "u_propietario",
+    "tipo": "personal",
+    "id": "PER-MY07CLQW21S"
+  },
+  {
+    "ci": "DEMO-008",
+    "demo": true,
+    "en": "2026-12-23T14:02:34.905Z",
+    "por": "u_propietario",
+    "tipo": "personal",
+    "id": "PER-MY07CLQX08L"
+  },
+  {
+    "ci": "DEMO-007",
+    "demo": true,
+    "en": "2026-12-23T14:02:34.905Z",
+    "por": "u_propietario",
+    "tipo": "personal",
+    "id": "PER-MY07CLQXLDG"
+  }
+]

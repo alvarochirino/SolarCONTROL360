@@ -1,0 +1,153 @@
+[
+  {
+    "actualizadoEn": "2026-12-23T14:02:35.392Z",
+    "actualizadoPor": "u_propietario",
+    "creadoEn": "2026-12-23T14:02:35.392Z",
+    "creadoPor": "u_propietario",
+    "id": "Pdemo1my07clrf",
+    "proyectoId": "Pdemo1my07clrf",
+    "textos": {
+      "baterias": "No corresponde",
+      "canalizaciones": "Conduit resistente a UV en exterior",
+      "conductores": "Cable solar 4 mm²; AC 8.36 mm² cobre",
+      "estructura": "Riel de aluminio con soportes sobre apoyos",
+      "faltantes": "El plano no indica el recorrido exacto de la canalización.",
+      "inversores": "1 inversor de 5 kW con 2 MPPT",
+      "paneles": "10 módulos monocristalinos de 550 Wp",
+      "protecciones": "Interruptor AC 32 A, diferencial 30 mA, SPD tipo 2 en DC y AC, seccionador DC",
+      "tierra": "1 jabalina(s) de 2,40 m, objetivo 10 ohm o menos",
+      "ubicacion": "Inversor en garaje, tablero al ingreso"
+    },
+    "validado": {
+      "fecha": "2026-12-01",
+      "nombre": "Rosa Demo",
+      "por": "u_propietario",
+      "registro": "RNI-DEMO"
+    }
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.101Z",
+    "actualizadoPor": "u_propietario",
+    "creadoEn": "2026-12-23T14:02:36.101Z",
+    "creadoPor": "u_propietario",
+    "id": "Pdemo2my07cmnr",
+    "proyectoId": "Pdemo2my07cmnr",
+    "textos": {
+      "baterias": "2 x 5 kWh LFP con BMS integrado",
+      "canalizaciones": "Conduit resistente a UV en exterior",
+      "conductores": "Cable solar 4 mm²; AC 13.28 mm² cobre",
+      "estructura": "Riel de aluminio con soportes sobre apoyos",
+      "faltantes": "El plano no indica el recorrido exacto de la canalización.",
+      "inversores": "1 inversor de 8 kW con 2 MPPT",
+      "paneles": "16 módulos monocristalinos de 550 Wp",
+      "protecciones": "Interruptor AC 50 A, diferencial 30 mA, SPD tipo 2 en DC y AC, seccionador DC",
+      "tierra": "2 jabalina(s) de 2,40 m, objetivo 10 ohm o menos",
+      "ubicacion": "Inversor en garaje, tablero al ingreso"
+    },
+    "validado": {
+      "fecha": "2026-12-18",
+      "nombre": "Rosa Demo",
+      "por": "u_propietario",
+      "registro": "RNI-DEMO"
+    }
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.238Z",
+    "actualizadoPor": "u_propietario",
+    "creadoEn": "2026-12-23T14:02:36.238Z",
+    "creadoPor": "u_propietario",
+    "id": "Pdemo3my07cmrk",
+    "proyectoId": "Pdemo3my07cmrk",
+    "textos": {
+      "baterias": "No corresponde",
+      "canalizaciones": "Conduit resistente a UV en exterior",
+      "conductores": "Cable solar 4 mm²; AC 5.26 mm² cobre",
+      "estructura": "Riel de aluminio con soportes sobre apoyos",
+      "faltantes": "El plano no indica el recorrido exacto de la canalización.",
+      "inversores": "1 inversor de 3 kW con 2 MPPT",
+      "paneles": "6 módulos monocristalinos de 550 Wp",
+      "protecciones": "Interruptor AC 20 A, diferencial 30 mA, SPD tipo 2 en DC y AC, seccionador DC",
+      "tierra": "1 jabalina(s) de 2,40 m, objetivo 10 ohm o menos",
+      "ubicacion": "Inversor en garaje, tablero al ingreso"
+    },
+    "validado": {
+      "fecha": "2026-12-09",
+      "nombre": "Rosa Demo",
+      "por": "u_propietario",
+      "registro": "RNI-DEMO"
+    }
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:36.460Z",
+    "actualizadoPor": "u_propietario",
+    "creadoEn": "2026-12-23T14:02:36.460Z",
+    "creadoPor": "u_propietario",
+    "id": "Pdemo4my07cmxm",
+    "proyectoId": "Pdemo4my07cmxm",
+    "textos": {
+      "baterias": "1 x 5 kWh LFP con BMS integrado",
+      "canalizaciones": "Conduit resistente a UV en exterior",
+      "conductores": "Cable solar 4 mm²; AC 13.28 mm² cobre",
+      "estructura": "Riel de aluminio con soportes sobre apoyos",
+      "faltantes": "El plano no indica el recorrido exacto de la canalización.",
+      "inversores": "1 inversor de 6 kW con 2 MPPT",
+      "paneles": "12 módulos monocristalinos de 550 Wp",
+      "protecciones": "Interruptor AC 40 A, diferencial 30 mA, SPD tipo 2 en DC y AC, seccionador DC",
+      "tierra": "2 jabalina(s) de 2,40 m, objetivo 10 ohm o menos",
+      "ubicacion": "Inversor en garaje, tablero al ingreso"
+    },
+    "validado": {
+      "fecha": "2026-11-24",
+      "nombre": "Rosa Demo",
+      "por": "u_propietario",
+      "registro": "RNI-DEMO"
+    }
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:37.452Z",
+    "actualizadoPor": "u_propietario",
+    "creadoEn": "2026-12-23T14:02:37.452Z",
+    "creadoPor": "u_propietario",
+    "id": "Pdemo5my07cnp8",
+    "proyectoId": "Pdemo5my07cnp8",
+    "textos": {
+      "baterias": "3 x 5 kWh LFP con BMS integrado",
+      "canalizaciones": "Conduit resistente a UV en exterior",
+      "conductores": "Cable solar 4 mm²; AC 8.36 mm² cobre",
+      "estructura": "Riel de aluminio con soportes sobre apoyos",
+      "faltantes": "El plano no indica el recorrido exacto de la canalización.",
+      "inversores": "1 inversor de 5 kW con 2 MPPT",
+      "paneles": "8 módulos monocristalinos de 550 Wp",
+      "protecciones": "Interruptor AC 32 A, diferencial 30 mA, SPD tipo 2 en DC y AC, seccionador DC",
+      "tierra": "2 jabalina(s) de 2,40 m, objetivo 10 ohm o menos",
+      "ubicacion": "Inversor en garaje, tablero al ingreso"
+    },
+    "validado": {
+      "fecha": "2026-10-04",
+      "nombre": "Rosa Demo",
+      "por": "u_propietario",
+      "registro": "RNI-DEMO"
+    }
+  },
+  {
+    "actualizadoEn": "2026-12-23T14:02:38.454Z",
+    "actualizadoPor": "u_propietario",
+    "creadoEn": "2026-12-23T14:02:38.454Z",
+    "creadoPor": "u_propietario",
+    "id": "Pdemo6my07coh6",
+    "proyectoId": "Pdemo6my07coh6",
+    "textos": {
+      "baterias": "No corresponde",
+      "canalizaciones": "Conduit resistente a UV en exterior",
+      "conductores": "Cable solar 4 mm²; AC 8.36 mm² cobre",
+      "estructura": "Riel de aluminio con soportes sobre apoyos",
+      "faltantes": "El plano no indica el recorrido exacto de la canalización.",
+      "inversores": "1 inversor de 4 kW con 2 MPPT",
+      "paneles": "8 módulos monocristalinos de 550 Wp",
+      "protecciones": "Interruptor AC 25 A, diferencial 30 mA, SPD tipo 2 en DC y AC, seccionador DC",
+      "tierra": "1 jabalina(s) de 2,40 m, objetivo 10 ohm o menos",
+      "ubicacion": "Inversor en garaje, tablero al ingreso"
+    },
+    "validado": null
+  }
+]
