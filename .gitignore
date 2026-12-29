@@ -1,6 +1,6 @@
 node_modules/
 dist/
 .env
-archivos/
+/archivos/
 *.log
 .DS_Store
