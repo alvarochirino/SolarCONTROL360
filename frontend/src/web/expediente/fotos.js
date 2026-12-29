@@ -20,14 +20,15 @@ P.fotos = x => {
           }
         ).join("")}</select></label></div>`
       : "") +
-      T.FOTOS.filter(k => !q || k[0] === q)
+      (T.FOTOS.filter(k => !q || k[0] === q)
         .map(([k, n]) => {
           const r = x.fotos.filter(f => f.cat === k).sort((a, b) => b.fecha.localeCompare(a.fecha));
           return r.length
-            ? `<h3>${n}</h3><div class="gal">${r.map(f => `<button data-form="foto" data-args="${esc(f.id)}" class="${f.anulada ? "anul" : ""}">${img(f)}<span>${esc(f.desc || "Sin descripción")}<small>${f10(f.fecha)}${f.cliente ? " · visible al cliente" : ""}${f.assetId ? "" : f.assetId === "" ? " · original perdido" : " · por enviar"}${f.anulada ? " · anulada" : ""}</small></span></button>`).join("")}</div>`
+            ? `<section class="etapa"><h3>${n}</h3><div class="gal">${r.map(f => `<button data-form="foto" data-args="${esc(f.id)}" class="${f.anulada ? "anul" : ""}">${img(f)}<span>${esc(f.desc || "Sin descripción")}<small>${f10(f.fecha)}${f.cliente ? " · visible al cliente" : ""}${f.assetId ? "" : f.assetId === "" ? " · original perdido" : " · por enviar"}${f.anulada ? " · anulada" : ""}</small></span></button>`).join("")}</div></section>`
             : "";
         })
-        .join("") || vac("Sin fotografías."),
+        .join("")
+        .replace(/^.+$/s, t => `<div class="etapas">${t}</div>`) || vac("Sin fotografías.")),
     boton("Agregar fotografías", "fotos", [p.id, q || "INMUEBLE"], "pri", "fotos"),
     "Se conserva el archivo original con su huella SHA-256. La fecha y las coordenadas se toman de la cámara cuando la foto las trae."
   );

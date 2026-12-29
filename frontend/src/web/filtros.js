@@ -46,7 +46,7 @@ export const filtros = todo => {
           return `<option value="${esc(a)}" ${String(f[k] || "") === String(a) ? "selected" : ""}>${esc(b)}</option>`;
         })
         .join("")}</select></label>`;
-  return `<div class="filtros"><label>Buscar<input id="fl-q" data-filtro="q" value="${esc(f.q || "")}" placeholder="Código, cliente o dirección"></label>${s(
+  return `<div class="filtros"><label>Buscar<input id="fl-q" data-filtro="q" value="${esc(f.q || "")}" placeholder="Código, cliente…"></label>${s(
     "estado",
     "Estado",
     T.ESTADOS.map((e, i) => [i + 1, e])

@@ -61,7 +61,7 @@
 }
 #cu {
   display: grid;
-  grid-template-columns: 216px minmax(0, 1fr);
+  grid-template-columns: var(--menu) minmax(0, 1fr);
 }
 #nav {
   background: var(--az);
@@ -70,6 +70,11 @@
   top: 61px;
   height: calc(100dvh - 61px);
   overflow: auto;
+  display: flex;
+  flex-direction: column;
+}
+#nav > * {
+  flex: none;
 }
 #nav a {
   display: flex;
@@ -100,7 +105,7 @@
   stroke-linejoin: round;
 }
 #yo {
-  margin: 14px 12px 0;
+  margin: auto 12px 0; /* la cuenta queda al pie del menú */
   padding-top: 12px;
   border-top: 1px solid #ffffff30;
   color: #c3d3e0;
@@ -117,8 +122,7 @@
   font-size: 15px;
 }
 #main {
-  padding: 20px 24px 80px;
-  max-width: 1240px;
+  padding: 20px var(--mx) 64px;
   width: 100%;
 }
 .cliente #nav,
@@ -131,5 +135,6 @@
   display: block;
 }
 .cliente #main {
-  margin: auto;
+  /* franjas de borde a borde y contenido centrado */
+  --mx: max(clamp(16px, 1.8vw, 44px), calc((100vw - 1400px) / 2));
 }

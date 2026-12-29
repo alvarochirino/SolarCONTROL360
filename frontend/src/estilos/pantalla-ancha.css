@@ -1,0 +1,103 @@
+/* Aprovechar el ancho: qué se reparte en columnas cuando la pantalla lo permite. */
+.filtros {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(142px, 1fr));
+}
+.filtros label {
+  max-width: none;
+}
+.filtros:not(:has(label:nth-child(4))) {
+  grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 340px));
+}
+.rep {
+  grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+}
+.rep > div {
+  border: 1px solid var(--li);
+  border-radius: 6px;
+  padding: 16px 18px;
+}
+.sec > header p,
+.ficha > p,
+.vacio p,
+.sec > .alerta {
+  max-width: 110ch;
+}
+.qrm {
+  object-fit: contain;
+}
+td > .b + .b {
+  margin-left: 6px;
+}
+@media (min-width: 601px) {
+  /* Los botones de cada fila quedan alineados al borde derecho. */
+  td:last-child:has(> .b) {
+    text-align: right;
+    white-space: nowrap;
+    padding-right: 0;
+  }
+}
+@media (min-width: 901px) {
+  /* Las etapas con pocas fotos comparten renglón. */
+  .etapas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 28px;
+  }
+  .etapa {
+    max-width: 100%;
+  }
+  .etapa .gal {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .etapa .gal > * {
+    width: 230px;
+  }
+}
+@media (min-width: 1500px) {
+  .kpis {
+    grid-template-columns: repeat(6, 1fr);
+  }
+  #main > .sec > .lista {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 40px;
+  }
+  .sec:has(> .ficha + .ficha),
+  .grupo:has(> .ficha + .ficha) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 18px;
+  }
+  .sec:has(> .ficha + .ficha) > :not(.ficha),
+  .grupo:has(> .ficha + .ficha) > :not(.ficha) {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+  }
+  .ficha + .ficha,
+  .ficha:has(+ .ficha) {
+    margin: 0;
+  }
+}
+@media (min-width: 601px) {
+  td:last-child > .bots {
+    justify-content: flex-end;
+  }
+  .bases {
+    grid-template-columns: repeat(auto-fit, minmax(98px, 1fr));
+  }
+}
+/* Las 16 pestañas del expediente a la vista: más juntas, y en dos renglones si no caben en uno. */
+@media (min-width: 901px) {
+  .tabs {
+    flex-wrap: wrap;
+    row-gap: 0;
+  }
+}
+@media (min-width: 901px) and (max-width: 1699px) {
+  .tabs a {
+    padding: 10px 4.5px;
+    font-size: 14px;
+  }
+}

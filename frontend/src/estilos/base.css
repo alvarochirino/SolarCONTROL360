@@ -12,6 +12,8 @@
   --fo: #f3f6f8;
   --ro: #c62828;
   --ink: #17222d;
+  --menu: clamp(204px, 13vw, 264px); /* ancho del menú lateral */
+  --mx: clamp(16px, 1.8vw, 44px); /* margen lateral del contenido */
 }
 * {
   box-sizing: border-box;

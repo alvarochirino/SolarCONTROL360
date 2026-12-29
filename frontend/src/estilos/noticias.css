@@ -22,7 +22,7 @@
 }
 .np {
   background: #12304f url(/img/amanecer.jpg) center 62% / cover;
-  margin: 0 -24px;
+  margin: 0 calc(var(--mx) * -1);
   min-height: 400px;
   display: grid;
 }
@@ -31,7 +31,7 @@
   text-decoration: none;
   align-self: end;
   background: linear-gradient(transparent, #0b1d30ee 45%);
-  padding: 120px 24px 24px;
+  padding: 120px var(--mx) 24px;
 }
 .np h2 {
   color: #fff;
@@ -84,6 +84,7 @@
   margin: 0 0 4px;
 }
 .irn {
+  max-width: none;
   text-align: right;
   margin: 0 0 8px;
 }
@@ -92,11 +93,10 @@
 }
 @media (max-width: 900px) {
   .np {
-    margin: 0 -16px;
     min-height: 340px;
   }
   .np a {
-    padding: 100px 16px 18px;
+    padding: 100px var(--mx) 18px;
   }
   .nh h1 {
     font-size: 32px;

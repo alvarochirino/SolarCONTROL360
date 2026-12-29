@@ -35,8 +35,8 @@
   background: #fff;
   z-index: 9;
   border-bottom: 1px solid var(--li);
-  margin: 0 -24px 16px;
-  padding: 0 24px;
+  margin: 0 calc(var(--mx) * -1) 16px;
+  padding: 0 var(--mx);
   scrollbar-width: thin;
 }
 .tabs a {
