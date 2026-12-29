@@ -1,14 +1,14 @@
 /** CU-03: levantamiento de lo que llegó. Se cuenta cada material, se leen las series y se fotografía. */
 import { useLocalSearchParams } from "expo-router";
 import { useState } from "react";
-import { Pressable, View } from "react-native";
+import { Pressable } from "react-native";
 import { porRecibir } from "@sc360/compartido/recepcion.js";
 import { Escaner } from "../../src/escaner";
 import { Adjuntas, CAdjuntos, Enviar, useFormulario, useYo } from "../../src/formulario";
 import { f10, hora, hoy, leerNumero, nid, num } from "../../src/formato";
 import { armarRecepcion } from "../../src/reglas";
 import { adjuntos, motor, useVista } from "../../src/sistema";
-import { Boton, C, CFecha, CHora, CNumero, CSugerido, CTexto, Ficha, H1, H2, Icono, Nota, P, Pantalla } from "../../src/ui";
+import { Boton, C, CFecha, CHora, CNumero, CSugerido, CTexto, Ficha, Fila, H1, H2, Icono, Nota, P, Pantalla } from "../../src/ui";
 
 export default function Recibir() {
   const { id, envio } = useLocalSearchParams(),
@@ -128,14 +128,10 @@ function Contar({ c, envio }) {
                 <P>
                   Se esperan {num(x.pend)} {x.u}
                 </P>
-                <View style={{ flexDirection: "row", gap: 10 }}>
-                  <View style={{ flex: 1 }}>
-                    <CNumero l="En buen estado" valor={d.ok} alCambiar={t => item(x.i, { ok: t })} />
-                  </View>
-                  <View style={{ flex: 1 }}>
-                    <CNumero l="Con daño" valor={d.mal} alCambiar={t => item(x.i, { mal: t })} />
-                  </View>
-                </View>
+                <Fila>
+                  <CNumero l="En buen estado" valor={d.ok} alCambiar={t => item(x.i, { ok: t })} />
+                  <CNumero l="Con daño" valor={d.mal} alCambiar={t => item(x.i, { mal: t })} />
+                </Fila>
                 {ok === x.pend ? null : (
                   <Boton
                     chico

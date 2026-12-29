@@ -1,4 +1,4 @@
-# App móvil del técnico: probar, instalar y mantener
+# App móvil de obra: probar, instalar y mantener
 
 App Android hecha con Expo, en `movil/`. Usa el mismo servidor, las mismas cuentas y las mismas reglas que la web (`compartido/`). Los casos de uso están en [APP-MOVIL-CASOS-DE-USO.md](APP-MOVIL-CASOS-DE-USO.md).
 
@@ -53,7 +53,7 @@ El texto no lleva montos, clientes ni direcciones, porque se ve con la pantalla 
 
 ## En la oficina
 
-- **Asignar obras:** en el proyecto, _Cuadrilla asignada_. La cuenta del técnico debe tener elegida su ficha de personal. Un técnico sin obras no ve ninguna.
+- **Asignar obras:** en el proyecto, _Cuadrilla asignada_. La cuenta del técnico debe tener elegida su ficha de personal. Un técnico sin obras no ve ninguna; el administrador ve todas sin asignarse.
 - **Monto de compra directa:** _Configuración → Compras en obra_. Con 0, toda compra necesita un pedido autorizado.
 - **Responder pedidos:** _Compras → Pedidos de la obra_.
 

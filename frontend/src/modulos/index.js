@@ -1,7 +1,6 @@
 /**
  * Módulos con pantallas propias. Al agregar uno nuevo, sumarlo aquí.
  */
-import "./cotizador/campo.js";
 import "./cotizador/cotizacion.js";
 import "./cotizador/estado.js";
 import "./cotizador/estimaciones.js";
@@ -13,6 +12,7 @@ import "./cotizador/resultado.js";
 import "./documentos/actas.js";
 import "./documentos/asistente.js";
 import "./documentos/codigos.js";
+import "./documentos/escaner.js";
 import "./documentos/excelObra.js";
 import "./documentos/exportaciones.js";
 import "./documentos/importarAsms.js";
@@ -21,7 +21,7 @@ import "./documentos/lectorPdf.js";
 import "./documentos/librerias.js";
 import "./documentos/pdf.js";
 import "./documentos/pdfMatrizEmergencia.js";
-import "./gastos/campo.js";
+import "./gastos/avisos.js";
 import "./gastos/compra.js";
 import "./gastos/comun.js";
 import "./gastos/existencias.js";

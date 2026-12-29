@@ -38,7 +38,7 @@ export default function Entrar() {
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: C.az }}>
       <Pantalla>
-        <View style={{ alignItems: "center", marginVertical: 24 }}>
+        <View style={{ alignItems: "center", marginVertical: 16 }}>
           <Image
             source={require("../assets/icono.png")}
             style={{ width: 96, height: 96, borderRadius: 20 }}

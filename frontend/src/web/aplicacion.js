@@ -4,11 +4,10 @@
 import { APP, B, GASTOS, NOT } from "../enlaces.js";
 import { api } from "../api/index.js";
 import { DATOS as T } from "@sc360/compartido/datos.js";
-import { L, S } from "../base/estado.js";
+import { G, L, S } from "../base/estado.js";
 import { $, esc } from "../base/formato.js";
 import { puede } from "../base/permisos.js";
-import { A } from "../base/registro.js";
-import { INI, acceso, enSesion } from "./acceso.js";
+import { decorarAcceso, entrar, pedirAcceso } from "./acceso.js";
 import { acc, ico, vac, visor } from "./componentes.js";
 import { NAV, TABS, actual, fijarActual, ruta } from "./navegacion.js";
 import { portal } from "./portalCliente.js";
@@ -23,11 +22,12 @@ export function render() {
   document
     .querySelectorAll("#nav a")
     .forEach(a => a.toggleAttribute("aria-current", a.hash === "#" + r.v || (r.v === "proyecto" && a.hash === "#proyectos")));
-  document.body.classList.toggle("encampo", r.v === "campo");
   const banda =
     S.rol !== S.rolReal
       ? `<div class="banda">Viendo como ${esc(T.ROLES[S.rol][0])}. ${acc("Volver a mi perfil", "probar", [""], "chico")}</div>`
-      : "";
+      : S.listo && S.rolReal === "CONSULTA"
+        ? `<div class="banda">Su cuenta puede consultar, pero todavía no tiene un perfil de trabajo. Pídalo al administrador, por favor.</div>`
+        : "";
   let html;
   try {
     html =
@@ -119,24 +119,22 @@ addEventListener("hashchange", () => {
 /* ---------- arranque ---------- */
 async function iniciar() {
   $("#nav").innerHTML =
-    NAV.map(([k, t, d]) => `<a href="#${k}">${ico(d)}${t}</a>`).join("") + `<button data-acc="salir">Salir</button>`;
-  acceso();
+    NAV.map(([k, t, d]) => `<a href="#${k}">${ico(d)}${t}</a>`).join("") +
+    `<p id="yo"></p><button data-acc="salir">Salir</button>`;
+  decorarAcceso();
   render();
   api.noticias.leer().then(mostrarNoticias, () => {});
   let yo;
   try {
     yo = await api.sesion.actual();
   } catch {
-    return acceso({ sinConexion: 1 });
+    return pedirAcceso({ sinConexion: 1 });
   }
-  if (!yo || yo.debeCambiar) {
-    A.mostrarAcceso();
-    return acceso(yo ? { cambiar: yo } : { sin: 1 });
-  }
+  if (!yo || yo.debeCambiar) return pedirAcceso({ cambiar: !!yo });
   S.usuario = yo;
   S.uid = yo.id;
   S.nombres[yo.id] = yo.nombre;
-  api.sesion.cuandoSePierda(() => acceso({ sin: 1, vencida: 1 }));
+  api.sesion.cuandoSePierda(() => pedirAcceso({ vencida: 1 }));
   api.eventos.escuchar("noticias", () => api.noticias.leer().then(mostrarNoticias, () => {}));
   if (yo.tipo === "CLIENTE") {
     await iniciarPortal();
@@ -146,9 +144,15 @@ async function iniciar() {
   api.eventos.conectar();
 }
 
+/** Quién entró y con qué perfil, al pie del menú. */
+function mostrarCuenta() {
+  const p = G("personal", (G("staff", S.uid) || {}).persona);
+  $("#yo").innerHTML = `<b>${esc(p ? p.nombre : S.usuario.nombre)}</b>${esc(T.ROLES[S.rolReal][0])}`;
+}
+
 function mostrarNoticias(d) {
   S.noticias = d;
-  acceso();
+  decorarAcceso();
   if (S.portal && location.hash === "#noticias") $("#main").innerHTML = NOT.html(1);
   B.pintar();
 }
@@ -156,7 +160,7 @@ function mostrarNoticias(d) {
 /** El cliente sólo ve su resumen publicado y sus mensajes. */
 async function iniciarPortal() {
   S.portal = 1;
-  acceso({ cliente: 1 });
+  entrar();
   let d = null,
     e = null;
   const mostrar = () => portal(S.uid, d, e, x => ((e = x), mostrar()));
@@ -177,8 +181,9 @@ async function iniciarEquipo() {
   S.owner = S.usuario.propietario;
   S.rol = S.rolReal = S.usuario.rol;
   S.conectado = true;
-  acceso({});
-  if (INI[S.rolReal] && enSesion() && /^(#inicio)?$/.test(location.hash)) location.hash = INI[S.rolReal];
+  mostrarCuenta();
+  entrar();
+  render();
   await B.recuperarCola();
   if (puede("ia") || puede("documentos"))
     api.asistente.limites().then(
@@ -214,7 +219,7 @@ async function iniciarEquipo() {
           if (S.rol === S.rolReal) S.rol = r;
           S.rolReal = r;
         }
-        if (["staff", "personal"].includes(c)) acceso({});
+        if (["staff", "personal"].includes(c)) mostrarCuenta();
         leida(c);
         B.pintar();
       },

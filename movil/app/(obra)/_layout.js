@@ -23,6 +23,7 @@ export default function Pestanas() {
         tabBarInactiveTintColor: C.gr,
         tabBarStyle: { height: 64 + abajo, paddingTop: 4, paddingBottom: abajo + 6 },
         tabBarLabelStyle: { fontSize: 13, fontWeight: "600" },
+        tabBarAllowFontScaling: false, // con letra muy grande los cuatro nombres no caben
       }}
     >
       <Tabs.Screen

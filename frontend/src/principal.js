@@ -15,7 +15,6 @@ import "./base/tablas.js";
 import "./servicios/index.js";
 import "./formularios/index.js";
 import "./modulos/index.js";
-import "./movil/index.js";
 import "./web/index.js";
 import "./demo/index.js";
 

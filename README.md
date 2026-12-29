@@ -1,6 +1,6 @@
 # SOLARCONTROL 360
 
-Control integral de obras solares residenciales de ARQPLAN Solar: consola web para la oficina, app Android para el técnico y portal para el cliente.
+Control integral de obras solares residenciales de ARQPLAN Solar: consola web para la oficina, app Android para el técnico y el administrador, y portal para el cliente.
 
 ## Empezar en la computadora
 
@@ -36,12 +36,11 @@ solarcontrol360/
 │       ├── servicios/   Cálculos sobre los datos de una obra
 │       ├── formularios/ Un archivo por tema
 │       ├── web/         Consola de oficina: vistas/ y expediente/ (pestañas de la obra)
-│       ├── movil/       App de campo del instalador
 │       ├── modulos/     Gastos y pagos, cotizador, documentos, noticias
 │       ├── demo/        Generador de viviendas ficticias
 │       └── estilos/     Colores en base.css; un archivo por zona
 ├── base-de-datos/       migraciones/ (estructura) y semillas/ (contenido inicial y ficticio)
-├── movil/               App Android del técnico (Expo); tiene su propio npm install
+├── movil/               App Android de obra (Expo); tiene su propio npm install
 └── docs/                Arquitectura, base de datos, usuarios, Railway y guía de cambios
 ```
 

@@ -8,6 +8,7 @@
  *   usa    otros registros que necesita: si uno de ellos está rechazado, espera
  */
 import { aplicarRecepcion } from "@sc360/compartido/recepcion.js";
+import { DATOS } from "@sc360/compartido/datos.js";
 import { hoy } from "./formato.js";
 
 const VACIA = {
@@ -23,7 +24,15 @@ const VACIA = {
   documentos: [],
   personal: [],
   materiales: [],
+  habilitaciones: null,
+  beneficios: [],
   al: "",
+};
+
+/** Entran el administrador y los perfiles que reciben, piden y compran material en obra. */
+export const usaLaApp = rol => {
+  const p = (DATOS.ROLES[rol] || ["", ""])[1].split(" ");
+  return p[0] === "*" || ["recepcion", "pedido", "gasto"].every(x => p.includes(x));
 };
 
 export const claveDe = e => (e.tipo === "recepcion" ? "recepciones/" + e.recepcion.id : `${e.col}/${e.datos.id}`);
@@ -223,9 +232,14 @@ export function crearMotor({ almacen, api, archivos, espera = 30000 }) {
       const t = (await api.pedir("POST", "/sesion", { correo, clave })).token;
       api.usar({ servidor, token: t });
       const { usuario } = await api.pedir("GET", "/sesion");
-      if (!usuario || usuario.tipo !== "EQUIPO") {
+      const cliente = !usuario || usuario.tipo !== "EQUIPO";
+      if (cliente || !usaLaApp(usuario.rol)) {
         await api.pedir("DELETE", "/sesion").catch(() => {});
-        throw new Error("Esta app es para el personal de obra. Los clientes entran por la página web.");
+        throw new Error(
+          cliente
+            ? "Esta app es para el personal de obra. Los clientes entran por la página web."
+            : "Su perfil trabaja en la consola web. Si también necesita la app, pídalo al administrador."
+        );
       }
       token = t;
       await almacen.secreto.poner(t);

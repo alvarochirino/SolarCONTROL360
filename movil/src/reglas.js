@@ -328,24 +328,40 @@ export function serieNueva(s, lista, vista) {
   return e ? `Ya registrado en ${(vista.proyectos.find(p => p.id === e.proyectoId) || {}).codigo || "otra obra"}: ${s}` : "";
 }
 
+/** Cómo saludar: el primer nombre, con su título si lo tiene («Arq. Alvaro»). */
+export const trato = n => (n.trim().match(/^(?:(?:arq|ing|lic|dr|dra|sr|sra|tec|téc|univ)\.?\s+)?\S+/i) || [""])[0];
+
 /** Texto corto de lo que falta recibir de una orden. */
 export const resumenOrden = c => porRecibir(c).map(x => `${x.desc}: ${num(x.pend)} ${x.u || ""}`.trim());
 
 /** Lo que el técnico tiene por hacer, de lo más urgente a lo menos. */
 export function tareas(v, uid) {
   const o = [],
-    obra = id => (v.proyectos.find(p => p.id === id) || {}).codigo || "",
+    codigo = id => (v.proyectos.find(p => p.id === id) || {}).codigo || "",
     mios = v.gastos.filter(g => !g.creadoPor || g.creadoPor === uid);
   for (const g of mios) {
     if (g.estado === "PAGADO")
-      o.push({ ir: "/gastos/" + g.id, t: `Pago efectuado: ${bs(g.total)}`, d: `${g.codigo}. Confirme si lo recibió.`, c: "ok" });
+      o.push({
+        ir: "/gastos/" + g.id,
+        obra: g.proyectoId,
+        t: `Pago efectuado: ${bs(g.total)}`,
+        d: `${g.codigo}. Confirme si lo recibió.`,
+        c: "ok",
+      });
     if (g.estado === "OBSERVADO")
-      o.push({ ir: "/gastos/" + g.id, t: `Falta corregir ${g.codigo}`, d: (g.observado || {}).motivo || "", c: "mal" });
+      o.push({
+        ir: "/gastos/" + g.id,
+        obra: g.proyectoId,
+        t: `Falta corregir ${g.codigo}`,
+        d: (g.observado || {}).motivo || "",
+        c: "mal",
+      });
   }
   for (const p of v.pedidos)
     if (p.estado === "TECNICO" && (!p.creadoPor || p.creadoPor === uid))
       o.push({
         ir: "/pedidos/" + p.id,
+        obra: p.proyectoId,
         t: "Puede comprar su pedido",
         d: `${p.codigo} · hasta ${bs(((p.respuesta || {}).tope || 0) - usadoDe(p.id, v.gastos))}`,
         c: "ok",
@@ -354,12 +370,19 @@ export function tareas(v, uid) {
     if (c.paso < 7)
       o.push({
         ir: "/recibir/" + c.id,
+        obra: c.proyectoId,
         t: "Materiales por recibir",
-        d: [obra(c.proyectoId), c.codigo, c.proveedor].filter(Boolean).join(" · "),
+        d: [codigo(c.proyectoId), c.codigo, c.proveedor].filter(Boolean).join(" · "),
         c: "sol",
       });
   for (const g of mios)
     if (g.tipo === "TRANSPORTE" && !g.entrega && g.estado !== "ANULADO")
-      o.push({ ir: "/gastos/" + g.id, t: "Transporte por entregar", d: `${g.codigo} · ${g.proveedor}`, c: "gris" });
+      o.push({
+        ir: "/gastos/" + g.id,
+        obra: g.proyectoId,
+        t: "Transporte por entregar",
+        d: `${g.codigo} · ${g.proveedor}`,
+        c: "gris",
+      });
   return o;
 }

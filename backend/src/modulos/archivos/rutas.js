@@ -27,7 +27,13 @@ rutasArchivos.post("/", soloEquipo, express.raw({ type: () => true, limit: "25mb
   const mime = tipoReal(req.body);
   if (!mime) throw invalido("Archivo no admitido. Use una foto o un PDF.");
   const id = randomBytes(16).toString("hex");
-  await guardarArchivo({ id, mime, sha256: createHash("sha256").update(req.body).digest("hex"), contenido: req.body, usuario: req.usuario.id });
+  await guardarArchivo({
+    id,
+    mime,
+    sha256: createHash("sha256").update(req.body).digest("hex"),
+    contenido: req.body,
+    usuario: req.usuario.id,
+  });
   res.status(201).json({ id });
 });
 
@@ -51,7 +57,12 @@ rutasArchivos.get("/:id", conSesion, async (req, res) => {
   const a = ID.test(id) && (await leerArchivo(id));
   if (!a || !a.contenido || !(await puedeVer(id, req.usuario, a.subidoPor))) throw noExiste("Ese archivo no existe.");
   res
-    .set({ "content-type": a.mime, "cache-control": "private, max-age=31536000, immutable", "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox", "content-disposition": "inline" })
+    .set({
+      "content-type": a.mime,
+      "cache-control": "private, max-age=31536000, immutable",
+      "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+      "content-disposition": "inline",
+    })
     .send(a.contenido);
 });
 

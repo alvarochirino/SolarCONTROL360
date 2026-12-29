@@ -3,6 +3,7 @@ import { test } from "node:test";
 import { direccion } from "../src/api.js";
 import { bs, hoy, leerFecha, leerNumero, num } from "../src/formato.js";
 import {
+  trato,
   anularGasto,
   armarCompra,
   armarEntrega,
@@ -122,4 +123,10 @@ test("pedido y tareas del día", () => {
     l.map(x => x.ir),
     ["/gastos/G", "/recibir/C"]
   );
+});
+
+test("saluda por el nombre y no sólo por el título", () => {
+  assert.equal(trato("Arq. Alvaro Chirino"), "Arq. Alvaro");
+  assert.equal(trato("Juan Pérez"), "Juan");
+  assert.equal(trato(""), "");
 });

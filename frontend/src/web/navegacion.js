@@ -20,7 +20,6 @@ export const NAV = [
   ["seguridad", "Seguridad", "M12 3 4 6v6c0 5 4 8 8 9 4-1 8-4 8-9V6zM9 12l2 2 4-4"],
   ["reportes", "Reportes", "M6 3h9l4 4v14H6zM9 17v-4M12.500 17v-7M16 17v-2"],
   ["noticias", "Noticias", "M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-3 2M7 9h7M7 12h7M7 15h4"],
-  ["campo", "App de campo", "M7 2h10v20H7zM11 19h2"],
   [
     "config",
     "Configuración",
@@ -55,7 +54,6 @@ try {
 
 export const ruta = () => {
   const t = location.hash.slice(1);
-  if (/^campo(-|$)/.test(t)) return { v: "campo", h: t };
   const m = t.match(/^p-([^-]+)-(\w+)$/);
   if (m) {
     if (m[1] !== actual) {

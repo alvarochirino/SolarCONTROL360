@@ -4,7 +4,7 @@
 import { NUCLEO as N } from "@sc360/compartido/nucleo.js";
 import { $, esc } from "./formato.js";
 import { aviso } from "./interfaz.js";
-import { enCampo, exige } from "./permisos.js";
+import { exige } from "./permisos.js";
 import { A, F } from "./registro.js";
 
 let abierto = null;
@@ -151,23 +151,23 @@ export function abrir(nombre, args = [], previo) {
       ),
       nan = spec.campos.filter(c => c.t === "num" && o[c.k] !== null && isNaN(o[c.k]));
     if (nan.length) {
-      er.textContent = (enCampo() ? "Por favor, revise el número en: " : "Número no válido en: ") + nan.map(c => c.l).join(", ");
+      er.textContent = "Número no válido en: " + nan.map(c => c.l).join(", ");
       return;
     }
     if (mal.length) {
-      er.textContent = (enCampo() ? "Por favor, complete: " : "Completar: ") + mal.map(c => c.l).join(", ");
+      er.textContent = "Completar: " + mal.map(c => c.l).join(", ");
       return;
     }
     bt.disabled = true;
     try {
       const r = await spec.guardar(o);
       if (typeof r === "string") {
-        er.textContent = enCampo() ? "Por favor, revise esto: " + r : r;
+        er.textContent = r;
         bt.disabled = false;
         return;
       }
       cerrar();
-      if (r !== false) aviso(spec.hecho || (enCampo() ? "Quedó guardado. Muchas gracias." : "Guardado"));
+      if (r !== false) aviso(spec.hecho || "Guardado");
     } catch (e) {
       console.error(e);
       er.textContent = e.message || "No se pudo guardar";

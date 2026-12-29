@@ -90,9 +90,22 @@
 .cliente .irn {
   margin: 0 0 28px;
 }
+@media (max-width: 900px) {
+  .np {
+    margin: 0 -16px;
+    min-height: 340px;
+  }
+  .np a {
+    padding: 100px 16px 18px;
+  }
+  .nh h1 {
+    font-size: 32px;
+  }
+}
 #top .marca img {
   height: 44px;
   width: auto;
+  flex: none;
 }
 #nav button {
   width: 100%;

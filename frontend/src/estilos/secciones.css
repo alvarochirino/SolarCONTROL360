@@ -2,6 +2,9 @@
 .sec {
   margin-top: 34px;
 }
+#main > .sec:first-child {
+  margin-top: 4px;
+}
 .sec > header {
   display: flex;
   flex-wrap: wrap;
@@ -173,7 +176,7 @@ td {
 }
 .obras {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(310px, 100%), 1fr));
   gap: 18px;
 }
 .obra {

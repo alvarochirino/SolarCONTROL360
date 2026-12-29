@@ -1,11 +1,12 @@
 import { router } from "expo-router";
 import { useState } from "react";
 import { Linking } from "react-native";
+import { norma } from "@sc360/compartido/gastos.js";
 import { preguntar, useYo } from "../../src/formulario";
-import { direccionDe, tareas } from "../../src/reglas";
+import { direccionDe, tareas, trato } from "../../src/reglas";
 import { claveDe } from "../../src/motor";
 import { motor, useEstado, useObra, useVista } from "../../src/sistema";
-import { Boton, COpciones, Ficha, H1, H2, Nota, P, Pantalla } from "../../src/ui";
+import { Boton, COpciones, CTexto, Ficha, H1, H2, Nota, P, Pantalla } from "../../src/ui";
 
 /** Envío que el servidor no aceptó: se corrige con lo que ya estaba escrito, se reintenta o se descarta. */
 function Rechazado({ e }) {
@@ -45,23 +46,35 @@ function Rechazado({ e }) {
   );
 }
 
+const Tarea = ({ t }) => (
+  <Ficha tono={t.c} onPress={() => router.push(t.ir)}>
+    <P fuerte>{t.t}</P>
+    <P chico>{t.d}</P>
+  </Ficha>
+);
+
 export default function Inicio() {
   const vista = useVista(),
     { cola, base } = useEstado(),
     obra = useObra(),
-    { uid, nombre } = useYo(),
-    [elegir, setElegir] = useState(false);
+    { uid, nombre, tecnico } = useYo(),
+    [elegir, setElegir] = useState(false),
+    [busca, setBusca] = useState("");
   const det = motor.detenidos(),
     mal = cola.filter(e => det.has(e.id)),
-    lista = tareas(vista, uid),
+    todas = tareas(vista, uid),
+    lista = todas.filter(t => t.obra === obra?.id),
+    otras = todas.filter(t => t.obra !== obra?.id),
     por = cola.filter(e => !det.has(e.id));
   if (!vista.proyectos.length)
     return (
       <Pantalla refrescar>
-        <H1>Hola{nombre ? ", " + nombre.split(" ")[0] : ""}</H1>
+        <H1>Hola{nombre ? ", " + trato(nombre) : ""}</H1>
         <P>
           {base.al
-            ? "Todavía no tiene obras asignadas. Pida a su supervisor que lo agregue a la cuadrilla."
+            ? tecnico
+              ? "Todavía no tiene obras asignadas. Pida a su supervisor que lo agregue a la cuadrilla."
+              : "Todavía no hay obras. Créelas en la consola web y aparecerán aquí."
             : "Conéctese a internet una vez para traer sus obras."}
         </P>
         <Boton onPress={() => motor.sincronizar()}>Buscar otra vez</Boton>
@@ -70,7 +83,7 @@ export default function Inicio() {
   const mapa = obra && (obra.lat ? `${+obra.lat},${+obra.lon}` : direccionDe(obra));
   return (
     <Pantalla refrescar>
-      <H1>Hola{nombre ? ", " + nombre.split(" ")[0] : ""}</H1>
+      <H1>Hola{nombre ? ", " + trato(nombre) : ""}</H1>
       {obra ? (
         <Ficha>
           <P fuerte>
@@ -95,12 +108,20 @@ export default function Inicio() {
         </Ficha>
       ) : null}
       {elegir ? (
-        <COpciones
-          l="Mis obras"
-          op={vista.proyectos.map(p => [p.id, `${p.codigo} · ${p.cliente}`])}
-          valor={obra?.id}
-          alCambiar={id => (motor.elegirObra(id), setElegir(false))}
-        />
+        <>
+          {vista.proyectos.length > 8 ? (
+            <CTexto l="Buscar obra" placeholder="Código, cliente o dirección" valor={busca} alCambiar={setBusca} />
+          ) : null}
+          <COpciones
+            l={tecnico ? "Mis obras" : "Obras"}
+            op={vista.proyectos
+              .filter(p => norma(`${p.codigo} ${p.cliente} ${direccionDe(p)}`).includes(norma(busca)))
+              .slice(0, 30)
+              .map(p => [p.id, `${p.codigo} · ${p.cliente}`])}
+            valor={obra?.id}
+            alCambiar={id => (motor.elegirObra(id), setElegir(false), setBusca(""))}
+          />
+        </>
       ) : null}
       {mal.length ? <H2>No se guardaron</H2> : null}
       {mal.map(e => (
@@ -108,14 +129,19 @@ export default function Inicio() {
       ))}
       <H2>Por hacer</H2>
       {lista.map(t => (
-        <Ficha key={t.ir + t.t} tono={t.c} onPress={() => router.push(t.ir)}>
-          <P fuerte>{t.t}</P>
-          <P chico>{t.d}</P>
-        </Ficha>
+        <Tarea key={t.ir + t.t} t={t} />
       ))}
       {lista.length ? null : (
-        <P>No tiene pendientes. Aquí verá los materiales por recibir, las respuestas a sus pedidos y sus pagos.</P>
+        <P>
+          {otras.length ? "Nada pendiente en esta obra." : "No tiene pendientes."} Aquí verá los materiales por recibir, las
+          respuestas a sus pedidos y sus pagos.
+        </P>
       )}
+      {otras.length ? <H2>En otras obras</H2> : null}
+      {otras.slice(0, 15).map(t => (
+        <Tarea key={t.ir + t.t} t={t} />
+      ))}
+      {otras.length > 15 ? <P chico>y {otras.length - 15} más. Cambie de obra para verlos.</P> : null}
       {por.length ? (
         <>
           <H2>Por enviar</H2>

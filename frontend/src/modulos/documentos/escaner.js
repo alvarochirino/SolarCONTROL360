@@ -1,12 +1,12 @@
 /**
- * App de campo · escáner de series.
+ * Escáner continuo de números de serie.
  */
-import { B, DOCS } from "../enlaces.js";
-import { De, G, L, S } from "../base/estado.js";
-import { $, esc, nid } from "../base/formato.js";
-import { A } from "../base/registro.js";
-import { guardar } from "../base/sincronizacion.js";
-import { hoy } from "./persona.js";
+import { B, DOCS } from "../../enlaces.js";
+import { De, G, L, S } from "../../base/estado.js";
+import { $, esc, nid } from "../../base/formato.js";
+import { A } from "../../base/registro.js";
+import { guardar } from "../../base/sincronizacion.js";
+import { hoy } from "../../servicios/fechas.js";
 
 /* ---------- escáner continuo; si no hay cámara en vivo, lee desde una fotografía ---------- */
 let lector = null;

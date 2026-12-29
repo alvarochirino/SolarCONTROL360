@@ -209,6 +209,31 @@ legend {
   background: #e6edf3;
   color: var(--gr);
 }
+/* Recordatorio de seguridad dentro de un formulario */
+.guia {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  background: #fff3dc;
+  margin: 0 0 14px;
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+.guia img {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 50%;
+  flex: none;
+}
+.guia b {
+  color: #7a4300;
+}
+.guia p {
+  margin: 2px 0;
+  line-height: 1.35;
+}
 #aviso {
   position: fixed;
   left: 50%;
@@ -233,7 +258,15 @@ legend {
 #aviso.malo {
   border-left: 8px solid var(--ro);
 }
+@media (max-width: 1150px) {
+  .dos {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
 @media (max-width: 900px) {
+  #nav a {
+    min-height: 46px;
+  }
   #menu {
     display: block;
   }
@@ -274,9 +307,6 @@ legend {
     margin: 0 -16px 12px;
     padding: 0 16px;
   }
-  .dos {
-    grid-template-columns: minmax(0, 1fr);
-  }
   .kpis {
     grid-template-columns: 1fr 1fr;
   }
@@ -308,14 +338,6 @@ legend {
     padding: 0 12px;
     flex: none;
   }
-  .gr .cel {
-    padding: 6px 8px;
-    aspect-ratio: 1.5;
-  }
-  .gr .cel b {
-    font-size: 22px;
-  }
-  .gr .cel span,
   .red:not(.pend) {
     display: none;
   }
@@ -375,6 +397,10 @@ legend {
   .cuerpo {
     flex: 1;
   }
+  .scroll > table:not(.stack) :is(th, td) {
+    padding-right: 6px;
+    font-size: 14px;
+  }
   .stack thead {
     display: none;
   }
@@ -405,5 +431,16 @@ legend {
   }
   .stack td:empty {
     display: none;
+  }
+}
+@media (max-width: 430px) {
+  #top .marca span {
+    display: none;
+  }
+}
+@media (max-width: 340px) {
+  .scroll > table:not(.stack) :is(th, td) {
+    padding-right: 4px;
+    font-size: 13px;
   }
 }

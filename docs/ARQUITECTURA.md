@@ -3,7 +3,7 @@
 ```
 Navegador o teléfono                      Servidor (Railway)                 PostgreSQL
 ┌───────────────────────────┐   HTTPS    ┌────────────────────────┐        ┌──────────────┐
-│ Consola web · app de campo│ ─────────► │ API Express            │ ─────► │ acceso, obra │
+│ Consola web · app Android │ ─────────► │ API Express            │ ─────► │ acceso, obra │
 │ · portal del cliente      │            │ sesión → permisos →    │        │ archivos     │
 │ Cola sin conexión         │ ◄───────── │ reglas → bitácora      │ ◄───── │ avisos       │
 └───────────────────────────┘  en vivo   └────────────────────────┘ NOTIFY └──────────────┘
@@ -25,9 +25,9 @@ Si dos personas editan el mismo registro a la vez, queda lo último que llegó, 
 
 ## Web y móvil
 
-La app Android del técnico (`movil/`, Expo) usa la misma API: entra con un token en lugar de una cookie, guarda datos y cola en SQLite y recibe avisos por Expo y Firebase. Lee todo lo que necesita de `/api/movil/datos`. Detalles en [APP-MOVIL.md](APP-MOVIL.md).
+La app Android para el técnico y el administrador (`movil/`, Expo) usa la misma API: entra con un token en lugar de una cookie, guarda datos y cola en SQLite y recibe avisos por Expo y Firebase. Lee todo lo que necesita de `/api/movil/datos`. Detalles en [APP-MOVIL.md](APP-MOVIL.md).
 
-La consola y la app de campo web son una sola aplicación. La app de campo (`frontend/src/movil/`) está en `/#campo` y es la pantalla inicial del técnico. Se instala desde el navegador del teléfono («Agregar a la pantalla de inicio») y abre sin conexión con lo último que se vio.
+La web es sólo la consola de administración (y el portal del cliente): al iniciar sesión se entra directo, sin pantalla intermedia. El trabajo en obra está en la app Android; la antigua app de campo web (`/#campo`) se retiró y sus enlaces abren la consola. La consola se adapta al teléfono y abre sin conexión con lo último que se vio.
 
 ## Diferencias con el prototipo
 

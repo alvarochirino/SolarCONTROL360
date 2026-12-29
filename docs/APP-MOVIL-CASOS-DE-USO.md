@@ -1,10 +1,10 @@
-# App móvil del técnico · casos de uso
+# App móvil de obra · casos de uso
 
-Definidos el 28/12/2026. **La etapa 1 está programada** en `movil/`; para instalarla, ver [APP-MOVIL.md](APP-MOVIL.md). Usuario: perfil **Técnico instalador**. Plataforma: Android.
+Definidos el 28/12/2026. **La etapa 1 está programada** en `movil/`; para instalarla, ver [APP-MOVIL.md](APP-MOVIL.md). Usuarios: **Técnico instalador** (sus obras) y **Administrador general** (todas, con las mismas funciones). Plataforma: Android.
 
 ## Principio
 
-La app móvil y la web son el mismo sistema: misma base de datos, misma API, mismas cuentas y mismas reglas (`compartido/`). Lo que el técnico registra en el teléfono aparece en la consola de la oficina, y al revés. La app de campo web (`/#campo`) sigue funcionando.
+La app móvil y la web son el mismo sistema: misma base de datos, misma API, mismas cuentas y mismas reglas (`compartido/`). Lo que el técnico registra en el teléfono aparece en la consola de la oficina, y al revés. La app reemplaza a la app de campo web, que se retiró el 29/12/2026: la web es sólo la consola de administración.
 
 ## Etapa 1 · Recepción, pedidos, compras y transporte (hecha)
 
@@ -37,7 +37,7 @@ La app móvil y la web son el mismo sistema: misma base de datos, misma API, mis
 4. El técnico recibe el aviso con la decisión.
 
 - **En la web:** bandeja de pedidos en _Compras_.
-- También se puede pedir desde la app de campo web.
+- También se puede pedir desde la consola.
 
 ### CU-06 Registrar una compra con su recibo
 
@@ -102,7 +102,7 @@ La app móvil y la web son el mismo sistema: misma base de datos, misma API, mis
 | CU-18 Calcular un sistema y enviarlo a la oficina    | _Cotizador_            |
 | CU-19 Mi perfil, habilitaciones, consejos y noticias | _Personal_, _Noticias_ |
 
-Hasta terminar las etapas 2 y 3, esos casos se siguen haciendo en la app de campo web.
+Hasta terminar las etapas 2 y 3, esos casos se hacen en la consola web, que se adapta al teléfono.
 
 ## Lo que queda fuera de la app del técnico
 
@@ -113,6 +113,7 @@ Pagar, aprobar compras o presupuestos, validar hitos, autorizar trabajos, emitir
 1. El técnico necesita autorización para comprar, con monto máximo. Por debajo de un monto menor que fija la oficina (_Configuración → Compras en obra_), compra directo.
 2. «Levantamiento» es la recepción y el conteo de equipos y materiales. La inspección del inmueble sigue en la consola.
 3. Cada técnico ve sólo sus obras: las de su perfil y aquellas en cuya cuadrilla está.
+4. El administrador usa la app con las funciones del técnico, en todas las obras y sin límite de compra. Aprobar pedidos y pagar sigue en la consola.
 
 ## Por tener en cuenta
 

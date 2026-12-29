@@ -128,6 +128,19 @@ textarea {
   background: #fff;
   border-color: #fff;
 }
+/* Botón con aspecto de enlace */
+.volver {
+  border: 0;
+  background: none;
+  color: var(--az2);
+  font-weight: 600;
+  min-height: 44px;
+  padding: 0;
+  margin-top: 8px;
+  cursor: pointer;
+  text-align: left;
+  text-decoration: underline;
+}
 .bots {
   display: flex;
   flex-wrap: wrap;

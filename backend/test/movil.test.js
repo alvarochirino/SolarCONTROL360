@@ -172,3 +172,32 @@ test("los avisos llegan a quien corresponde y no muestran montos ni clientes", a
   assert.ok(enviados.every(e => e.to === TEL));
   assert.doesNotMatch(JSON.stringify(enviados), /812|Reservado/);
 });
+
+test("el administrador usa la app con las funciones del técnico y en todas las obras", async () => {
+  await obra("PM-ADM", []); // sin cuadrilla: un técnico no la ve
+  const c = await orden("PM-ADM", "CADM"),
+    d = (await pedir("admin", "GET", "/movil/datos")).d;
+  assert.equal(d.usuario.rol, "ADMIN");
+  assert.equal(d.habilitaciones, null); // no tiene ficha de personal
+  assert.ok(d.proyectos.some(p => p.id === "PM-ADM") && d.compras.some(x => x.id === c.id));
+  assert.ok(d.compras.every(x => x.items.every(i => i.precio === undefined)));
+  const t = (await pedir("tecnico", "GET", "/movil/datos")).d;
+  assert.ok(!t.proyectos.some(p => p.id === "PM-ADM"));
+  assert.ok(t.habilitaciones && "capAltura" in t.habilitaciones);
+
+  const r = await recibir(c.id, recepcion({ id: "REC-ADM", items: [{ i: 0, ok: 10 }] }), "admin");
+  assert.equal(r.estado, 200, JSON.stringify(r.d));
+  await bien("admin", "pedidos", {
+    id: "PED-ADM", proyectoId: "PM-ADM", codigo: "P-ADM", estado: "PENDIENTE", motivo: "Falta", fecha: "2026-12-29",
+    items: [{ desc: "Cinta", cant: 1, u: "u" }],
+  }); // prettier-ignore
+  await bien("admin", "equipos", { id: "EQP-ADM", proyectoId: "PM-ADM", tipo: "Inversor", marca: "X", modelo: "Y", serie: "S-ADM", estado: "Recibido" }); // prettier-ignore
+  const g = await gasto(
+    {
+      id: "GAS-ADM", proyectoId: "PM-ADM", codigo: "G-ADM", tipo: "COMPRA", estado: "ENVIADO", proveedor: "Casa Luz", tipoDoc: "Factura",
+      doc: "ADM-1", fecha: "2026-12-29", total: 900, destino: "OBRA", quien: "DIRECTO", items: [{ desc: "Cinta", cant: 1, u: "u", precio: 900 }],
+    },
+    "admin"
+  ); // prettier-ignore
+  assert.equal(g.estado, 200, JSON.stringify(g.d)); // sin pedido previo: él mismo autoriza
+});

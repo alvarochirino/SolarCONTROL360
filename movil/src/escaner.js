@@ -5,7 +5,7 @@ import { Modal, Pressable, ScrollView, Text, Vibration, View } from "react-nativ
 import { SafeAreaView } from "react-native-safe-area-context";
 import { serieNueva } from "./reglas";
 import { useVista } from "./sistema";
-import { Boton, C, Entrada, Icono, P } from "./ui";
+import { ANCHO, Boton, C, Entrada, Icono, P } from "./ui";
 
 const CODIGOS = { barcodeTypes: ["code128", "code39", "code93", "qr", "datamatrix", "ean13", "itf14", "codabar", "pdf417"] };
 
@@ -50,13 +50,13 @@ export function Escaner({ titulo, series, alCambiar, cerrar, max = Infinity }) {
             </View>
           )}
         </View>
-        <View style={{ flex: 1, padding: 16 }}>
+        <View style={{ flex: 1, padding: 16, width: "100%", maxWidth: ANCHO, alignSelf: "center" }}>
           <Text accessibilityLiveRegion="polite" style={{ fontSize: 17, fontWeight: "700", color: C.az }}>
             {mensaje}
           </Text>
           <View style={{ flexDirection: "row", gap: 8, marginTop: 10 }}>
             <Entrada
-              style={{ flex: 1 }}
+              style={{ flex: 1, minWidth: 0 }}
               accessibilityLabel="Escribir una serie"
               placeholder="Escribir una serie"
               autoCapitalize="characters"

@@ -10,7 +10,7 @@ import { preparar } from "./archivos";
 import { bs, leerNumero, num, r2 } from "./formato";
 import { vigenteQR } from "./reglas";
 import { fuente, motor, useEstado, useVista } from "./sistema";
-import { Boton, C, Campo, CNumero, COpciones, CTexto, Entrada, Icono, Nota, P } from "./ui";
+import { ANCHO, Boton, C, Campo, CNumero, COpciones, CTexto, Entrada, Fila, Icono, Nota, P } from "./ui";
 
 /** Dice qué pasó de verdad: llegó a la oficina, o espera en el teléfono. Un rechazo ya muestra su propio motivo. */
 export async function anunciar(mensaje) {
@@ -110,21 +110,11 @@ export function CMateriales({ l, valor = [], alCambiar, conPrecio }) {
             </Pressable>
           </View>
           {i.cod ? null : <CTexto l="Marca, modelo o medida" valor={i.spec} alCambiar={x => editar(k, { spec: x })} />}
-          <View style={{ flexDirection: "row", gap: 10 }}>
-            <View style={{ flex: 1 }}>
-              <CNumero l="Cantidad" u={i.cod ? i.u : ""} valor={i.cant} alCambiar={x => editar(k, { cant: x })} />
-            </View>
-            {i.cod ? null : (
-              <View style={{ flex: 1 }}>
-                <CTexto l="Unidad" valor={i.u} placeholder="u, m, caja" alCambiar={x => editar(k, { u: x })} />
-              </View>
-            )}
-            {conPrecio ? (
-              <View style={{ flex: 1 }}>
-                <CNumero l="Precio c/u" u="Bs" valor={i.precio} alCambiar={x => editar(k, { precio: x })} />
-              </View>
-            ) : null}
-          </View>
+          <Fila>
+            <CNumero l="Cantidad" u={i.cod ? i.u : ""} valor={i.cant} alCambiar={x => editar(k, { cant: x })} />
+            {i.cod ? null : <CTexto l="Unidad" valor={i.u} placeholder="u, m, caja" alCambiar={x => editar(k, { u: x })} />}
+            {conPrecio ? <CNumero l="Precio c/u" u="Bs" valor={i.precio} alCambiar={x => editar(k, { precio: x })} /> : null}
+          </Fila>
         </View>
       ))}
       {conPrecio && suma > 0 ? <P fuerte>Suma de los precios: {bs(suma)}</P> : null}
@@ -148,7 +138,7 @@ function Elegir({ cerrar, elegir }) {
     l = materiales.filter(m => p.every(x => norma(`${m.desc} ${m.spec || ""} ${m.cod}`).includes(x))).slice(0, 40);
   return (
     <Modal animationType="slide" onRequestClose={cerrar}>
-      <SafeAreaView style={{ flex: 1, padding: 16 }}>
+      <SafeAreaView style={{ flex: 1, padding: 16, width: "100%", maxWidth: ANCHO, alignSelf: "center" }}>
         <Entrada autoFocus accessibilityLabel="Buscar material" placeholder="Buscar material" value={q} onChangeText={setQ} />
         <ScrollView keyboardShouldPersistTaps="handled" style={{ flex: 1, marginTop: 8 }}>
           {l.map(m => (
@@ -340,6 +330,8 @@ export function CQR({ obra, valor, alCambiar, rol }) {
 
 export const useYo = () => {
   const { usuario } = useEstado();
-  return { uid: usuario?.id, nombre: useVista().usuario.persona || usuario?.nombre || "" };
+  const { usuario: u } = useVista(),
+    rol = u.rol || usuario?.rol || "";
+  return { uid: usuario?.id, nombre: u.persona || usuario?.nombre || "", rol, tecnico: rol === "TECNICO" };
 };
 export const detalleItems = g => (g.items || []).map(i => `${i.desc}: ${num(i.cant)} ${i.u || ""}`.trim());

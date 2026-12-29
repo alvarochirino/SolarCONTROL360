@@ -4,14 +4,14 @@ import { miQR, useYo } from "../../src/formulario";
 import { bs, f10, r2 } from "../../src/formato";
 import { ESTADO, TIPO } from "../../src/reglas";
 import { fuente, useObra, useVista } from "../../src/sistema";
-import { Boton, Ficha, H1, H2, P, Pantalla, Pil } from "../../src/ui";
+import { Boton, Ficha, Fila, H1, H2, P, Pantalla, Pil } from "../../src/ui";
 
 const suma = l => r2(l.reduce((a, g) => a + (g.total || 0), 0));
 
 export default function Gastos() {
   const v = useVista(),
     obra = useObra(),
-    { uid } = useYo();
+    { uid, tecnico } = useYo();
   if (!obra)
     return (
       <Pantalla refrescar>
@@ -30,20 +30,16 @@ export default function Gastos() {
       <P chico>
         {obra.codigo} · {obra.cliente}
       </P>
-      <View style={{ flexDirection: "row", gap: 10 }}>
-        <View style={{ flex: 1 }}>
-          <Ficha tono="sol">
-            <P chico>Por cobrar</P>
-            <P fuerte>{bs(suma(l.filter(g => ["ENVIADO", "RECLAMO"].includes(g.estado))))}</P>
-          </Ficha>
-        </View>
-        <View style={{ flex: 1 }}>
-          <Ficha tono="ok">
-            <P chico>Pagado</P>
-            <P fuerte>{bs(suma(l.filter(g => ["PAGADO", "CONFIRMADO"].includes(g.estado))))}</P>
-          </Ficha>
-        </View>
-      </View>
+      <Fila min={130}>
+        <Ficha tono="sol">
+          <P chico>Por cobrar</P>
+          <P fuerte>{bs(suma(l.filter(g => ["ENVIADO", "RECLAMO"].includes(g.estado))))}</P>
+        </Ficha>
+        <Ficha tono="ok">
+          <P chico>Pagado</P>
+          <P fuerte>{bs(suma(l.filter(g => ["PAGADO", "CONFIRMADO"].includes(g.estado))))}</P>
+        </Ficha>
+      </Fila>
       {obra.cerrado ? (
         <P>Esta obra ya está cerrada y no admite gastos nuevos.</P>
       ) : (
@@ -51,11 +47,13 @@ export default function Gastos() {
           <Boton tipo="pri" icono="cart" onPress={() => router.push("/compra")}>
             Registrar una compra
           </Boton>
-          <P chico>
-            {d > 0
-              ? `Hasta ${bs(d)} compra sin pedir autorización. Para más, primero haga un pedido de material.`
-              : "Antes de comprar, haga un pedido de material para que lo autoricen."}
-          </P>
+          {tecnico ? (
+            <P chico>
+              {d > 0
+                ? `Hasta ${bs(d)} compra sin pedir autorización. Para más, primero haga un pedido de material.`
+                : "Antes de comprar, haga un pedido de material para que lo autoricen."}
+            </P>
+          ) : null}
           <Boton icono="car" onPress={() => router.push("/transporte")}>
             Pedir un transporte
           </Boton>

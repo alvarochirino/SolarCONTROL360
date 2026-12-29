@@ -4,15 +4,17 @@ Cada persona entra con correo y contraseña. El administrador crea las cuentas e
 
 | Perfil | Qué hace |
 |---|---|
-| Administrador general | Todo, incluida la configuración |
+| Administrador general | Todo, incluida la configuración. En la app móvil tiene las funciones del técnico, en todas las obras |
 | Director técnico | Valida datos, diseño y techo; aprueba cómputo y cambios; cotiza |
 | Supervisor de obra | Lleva la obra: inspección, compras, hitos, seguridad, pruebas y actas; responde los pedidos de material |
-| Técnico instalador | App móvil y app de campo, sólo en sus obras: recepción, pedidos, compras, transporte, equipos, avance, fotos y cálculo rápido |
+| Técnico instalador | App móvil, sólo en sus obras: recepción, pedidos, compras, transporte, y equipos. En la consola: jornada, seguridad, avance, fotos y cotizador |
 | Responsable de seguridad | Checklist, autorización de trabajo, incidentes y capacitaciones |
 | Almacén | Recepción, existencias, herramientas |
 | Administración | Proyectos, compras, precios, pagos y cotizaciones |
 | Consulta | Sólo lectura |
 | Cliente | Sólo su portal: avance, fotos publicadas y mensajes |
+
+En la app móvil entran Administrador, Técnico, Supervisor y Almacén: los que reciben, piden y compran material. Los demás perfiles usan la consola.
 
 **Propietario** no es un perfil: es la cuenta creada con `ADMIN_CORREO`. Es la única que administra cuentas, ve identificaciones (CI o NIT), consulta la bitácora y borra la demostración.
 

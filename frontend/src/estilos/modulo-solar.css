@@ -28,7 +28,9 @@
   background: #8a99a6;
 }
 .modulo.gr {
+  container-type: inline-size;
   width: 100%;
+  max-width: 620px;
   gap: 3px;
   border-width: 6px;
   border-radius: 8px;
@@ -59,6 +61,24 @@
 .gr .cel.validado,
 .gr .cel.concluido {
   color: #062414;
+}
+/* El nombre de cada hito se muestra sólo si cabe; el número y la descripción accesible quedan siempre. */
+@container (max-width: 520px) {
+  .gr .cel {
+    padding: 6px 5px;
+  }
+  .gr .cel span {
+    font-size: 12px;
+  }
+}
+@container (max-width: 425px) {
+  .gr .cel {
+    padding: 6px 8px;
+    aspect-ratio: 1.5;
+  }
+  .gr .cel span {
+    display: none;
+  }
 }
 .gr .cel:hover {
   filter: brightness(1.12);

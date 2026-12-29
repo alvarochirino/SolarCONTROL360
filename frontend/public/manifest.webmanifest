@@ -1,12 +1,11 @@
 {
-  "name": "SOLARCONTROL 360 · App de campo",
+  "name": "SOLARCONTROL 360 · Consola",
   "short_name": "SOLARCONTROL",
-  "description": "App de obra de ARQPLAN Solar",
+  "description": "Control de obras solares de ARQPLAN Solar",
   "lang": "es-BO",
-  "start_url": "/#campo",
+  "start_url": "/#inicio",
   "scope": "/",
   "display": "standalone",
-  "orientation": "portrait",
   "background_color": "#ffffff",
   "theme_color": "#12304f",
   "icons": [

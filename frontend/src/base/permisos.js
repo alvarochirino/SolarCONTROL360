@@ -11,14 +11,8 @@ export const puede = a => {
   return p === "*" || p.split(" ").includes(a);
 };
 
-export const enCampo = () => document.body.classList.contains("encampo");
-
 export const exige = a => {
   if (puede(a)) return true;
-  if (enCampo()) {
-    aviso("Esto lo realiza otro perfil. Si lo necesita, hable con su supervisor, por favor.", 1);
-    return false;
-  }
   aviso(`El perfil «${T.ROLES[S.rol][0]}» no puede hacer esto.`, 1);
   return false;
 };

@@ -1,7 +1,7 @@
 /** Cola sin señal, con un servidor simulado. Uso: npm test (dentro de movil/) */
 import assert from "node:assert/strict";
 import { beforeEach, test } from "node:test";
-import { crearMotor } from "../src/motor.js";
+import { crearMotor, usaLaApp } from "../src/motor.js";
 
 let mem, cola, secreto, red, pedidos, rechazar, datos;
 const almacen = {
@@ -167,4 +167,9 @@ test("si la foto se perdió se avisa, y el gasto llega igual", async () => {
   await quieto(m);
   assert.deepEqual(pedidos, ["G1"]);
   assert.match(m.leer().cola[0].error, /ya no está/);
+});
+
+test("entran el administrador y los perfiles de obra; los de oficina usan la consola", () => {
+  for (const r of ["ADMIN", "TECNICO", "SUPERVISOR", "ALMACEN"]) assert.equal(usaLaApp(r), true, r);
+  for (const r of ["DIRECTOR", "SEGURIDAD", "ADMINISTRACION", "CONSULTA", null]) assert.equal(usaLaApp(r), false, String(r));
 });

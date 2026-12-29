@@ -10,7 +10,7 @@ import { quien } from "../../base/usuarios.js";
 import { K, PD, bs0, calc, gestiona, guardaLocal, n0, st } from "./estado.js";
 import { pilE, ultimo } from "./estimaciones.js";
 import { formulario } from "./formulario.js";
-import { avisos, cifras, precision, rango, tablaMat } from "./resultado.js";
+import { avisos, cifras, precision, rango, tablaMat, texto } from "./resultado.js";
 
 /* ---------- escritorio: cotizador ---------- */
 const sec = (t, c, b = "", s = "") =>
@@ -112,7 +112,7 @@ export function oficina() {
     nv = l.filter(q => q.estado === "CAMPO").length;
   return (
     (k ? "" : `<p class="alerta">Faltan los precios y márgenes. Sin ellos se calcula el sistema, pero no el precio.</p>`) +
-    `<div class="cotz"><section class="sec"><header><div><h2>Cotizador</h2><p>${x ? `Trabajando en: ${esc(x.cliente)}` : "Elija el dato que tiene. El resto se calcula solo."}</p></div><div class="bots">${ac(x ? "Cerrar y empezar otro" : "Limpiar", "estsoltar", [], "chico")}</div></header>${formulario()}</section><section class="sec"><header><div><h2>Resultado</h2></div><div class="bots">${r.falta ? "" : bo("Guardar", "estguardar") + (gestiona() ? bo("Emitir cotización", "cotizacion", [], "pri") : "")}</div></header>${
+    `<div class="cotz"><section class="sec"><header><div><h2>Cotizador</h2><p>${x ? `Trabajando en: ${esc(x.cliente)}` : "Elija el dato que tiene. El resto se calcula solo."}</p></div><div class="bots">${ac(x ? "Cerrar y empezar otro" : "Limpiar", "estsoltar", [], "chico")}</div></header>${formulario()}</section><section class="sec"><header><div><h2>Resultado</h2></div><div class="bots">${r.falta ? "" : `<a class="b" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(texto(r))}">Compartir por WhatsApp</a>` + bo(gestiona() ? "Guardar" : "Enviar a la oficina", "estguardar", [], gestiona() ? "" : "pri") + (gestiona() ? bo("Emitir cotización", "cotizacion", [], "pri") : "")}</div></header>${
       r.falta
         ? `<div class="vacio" role="status"><p>${esc(r.falta)}</p></div>`
         : `<ul class="cif">${cifras(r)

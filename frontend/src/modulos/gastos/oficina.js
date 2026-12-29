@@ -3,7 +3,7 @@
  */
 import { gastosAbiertos } from "@sc360/compartido/expediente.js";
 import { O } from "../../enlaces.js";
-import { G } from "../../base/estado.js";
+import { G, S } from "../../base/estado.js";
 import { bs, esc, f10, num } from "../../base/formato.js";
 import { puede } from "../../base/permisos.js";
 import { LISTO, PAGABLE, TIPO, ac, bo, hoy, orden, r2, suma, vivos } from "./comun.js";
@@ -128,6 +128,8 @@ export const pendientes = pid => {
     if (g.estado === "ENVIADO" && puede("pagar")) o.push([`Pagar ${bs(g.total)}: ${g.codigo}`, "pagos"]);
     if (g.estado === "RECLAMO") o.push([`Pago no recibido: ${g.codigo}`, "pagos", 1]);
     if (g.estado === "ORDEN" && g.fecha < hoy()) o.push([`Transporte sin entregar: ${g.codigo}`, `p-${pid}-gastos`]);
+    if (g.estado === "PAGADO" && g.creadoPor === S.uid)
+      o.push([`Confirmar el pago de ${bs(g.total)}: ${g.codigo}`, `p-${pid}-gastos`]);
     if (g.estado === "OBSERVADO") o.push([`Gasto por corregir: ${g.codigo}`, `p-${pid}-gastos`]);
   }
   return o;

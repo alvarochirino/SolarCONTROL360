@@ -85,3 +85,26 @@ F.pesos = () => ({
     await guardar("config", { ...cfg(), id: "general", pesos: p });
   },
 });
+
+F.beneficios = () => {
+  const b = cfg().beneficios || {};
+  return {
+    titulo: "Beneficios por perfil",
+    intro: "Uno por línea. Cada persona ve los suyos en la app móvil, en Mi cuenta.",
+    valores: Object.fromEntries(Object.keys(T.ROLES).map(k => [k, (b[k] || []).join("\n")])),
+    campos: Object.entries(T.ROLES)
+      .filter(([k]) => k !== "CONSULTA")
+      .map(([k, r]) => ({ k, l: r[0], t: "area" })),
+    async guardar(v) {
+      const o = {};
+      for (const k in v) {
+        const l = v[k]
+          .split("\n")
+          .map(s => s.trim())
+          .filter(Boolean);
+        if (l.length) o[k] = l;
+      }
+      await guardar("config", { ...cfg(), id: "general", beneficios: o });
+    },
+  };
+};

@@ -25,6 +25,6 @@ P.equipos = x => {
         ]),
         "stack"
       ) || vac("Las series se cargan en la recepción o escaneando la placa.")),
-    acc("Escanear código", "escanear", [x.p.id], "", "equipos") + boton("Registrar equipo", "equipo", [x.p.id], "pri", "equipos")
+    acc("Escanear códigos", "escaner", [x.p.id], "", "equipos") + boton("Registrar equipo", "equipo", [x.p.id], "pri", "equipos")
   );
 };

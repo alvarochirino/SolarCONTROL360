@@ -15,7 +15,7 @@ const camposPerfil = extra => [
     l: "Ficha de personal",
     t: "sel",
     op: L("personal").map(p => [p.id, p.nombre]),
-    ayuda: "Une la cuenta con sus capacitaciones y le da su nombre en la app de campo",
+    ayuda: "Une la cuenta con sus capacitaciones y le da su nombre en la app móvil",
     ...extra,
   },
 ];

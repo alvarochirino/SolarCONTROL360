@@ -1,6 +1,6 @@
-/** Piezas de pantalla. Colores y tamaños de la app de campo web. */
+/** Piezas de pantalla. Colores de la consola web; tamaños para usar con una mano y con guantes. */
 import Ionicons from "@expo/vector-icons/Ionicons";
-import { useEffect, useState } from "react";
+import { Children, useEffect, useState } from "react";
 import {
   ActivityIndicator,
   KeyboardAvoidingView,
@@ -12,6 +12,7 @@ import {
   TextInput,
   View,
 } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { alCampo, f10, hoy, leerFecha } from "./formato";
 import { motor, useEstado } from "./sistema";
 
@@ -97,6 +98,15 @@ export function Ficha({ children, tono, onPress }) {
   );
 }
 
+/** Campos o fichas en una misma línea; si no caben (teléfono angosto o letra grande), bajan a la siguiente. */
+export const Fila = ({ children, min = 120 }) => (
+  <View style={{ flexDirection: "row", flexWrap: "wrap", columnGap: 10 }}>
+    {Children.map(children, x =>
+      x ? <View style={{ flexGrow: 1, flexShrink: 1, flexBasis: min, minWidth: min }}>{x}</View> : null
+    )}
+  </View>
+);
+
 /** Estado de la conexión y último mensaje, arriba de cada pantalla. */
 export function Barra() {
   const { sinRed, enviando, cola, aviso } = useEstado(),
@@ -136,7 +146,8 @@ export function Barra() {
 }
 
 export function Pantalla({ children, refrescar }) {
-  const [tirando, setTirando] = useState(false);
+  const [tirando, setTirando] = useState(false),
+    borde = useSafeAreaInsets();
   const tirar = async () => {
     setTirando(true);
     await motor.sincronizar();
@@ -147,7 +158,7 @@ export function Pantalla({ children, refrescar }) {
       <Barra />
       <ScrollView
         keyboardShouldPersistTaps="handled"
-        contentContainerStyle={{ padding: 16, paddingBottom: 48 }}
+        contentContainerStyle={[s.contenido, { paddingBottom: 48 + borde.bottom }]}
         refreshControl={refrescar ? <RefreshControl refreshing={tirando} onRefresh={tirar} colors={[C.az]} /> : undefined}
       >
         {children}
@@ -236,7 +247,7 @@ export function CFecha({ l, valor, alCambiar, futuro }) {
   const texto = t ?? (valor ? f10(valor) : "");
   return (
     <Campo l={l} ayuda={t && t.length === 10 && !leerFecha(t) ? "Esa fecha no existe." : null}>
-      <View style={{ flexDirection: "row", gap: 8 }}>
+      <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
         {rapidas.map(([f, n]) => (
           <Pressable
             key={n}
@@ -249,7 +260,7 @@ export function CFecha({ l, valor, alCambiar, futuro }) {
         ))}
         <Entrada
           accessibilityLabel={l}
-          style={{ flex: 1, minWidth: 0 }}
+          style={{ flexGrow: 1, flexShrink: 1, flexBasis: 130 }}
           placeholder="dd/mm/aaaa"
           keyboardType="number-pad"
           value={texto}
@@ -291,7 +302,10 @@ export function CSugerido({ l, ayuda, valor, alCambiar, lista, ...p }) {
   );
 }
 
+export const ANCHO = 640; // en una tableta el contenido no se estira de lado a lado
+
 export const s = StyleSheet.create({
+  contenido: { padding: 16, width: "100%", maxWidth: ANCHO, alignSelf: "center" },
   h1: { fontSize: 27, fontWeight: "800", color: C.az, marginBottom: 4 },
   h2: { fontSize: 20, fontWeight: "800", color: C.az, marginTop: 24, marginBottom: 6 },
   p: { fontSize: 16, lineHeight: 23, color: C.ink, marginVertical: 3 },

@@ -122,6 +122,6 @@ A.anularpedido = async id => {
   aviso("Pedido anulado");
 };
 
-/** Texto de un pedido, común a la consola y a la app de campo. */
+/** Texto de un pedido, común a la consola y a la app móvil. */
 export const textoPedido = p =>
   `<p>${esc(p.motivo)}${p.para ? ` · para el ${f10(p.para)}` : ""}<br><small>${f10(p.fecha)} · ${esc(quien(p.creadoPor))}</small></p><ul>${p.items.map(i => `<li>${esc(i.desc)}: ${num(i.cant)} ${esc(i.u)}</li>`).join("")}</ul>${p.respuesta ? `<p><b>Respuesta:</b> ${p.respuesta.tope ? `hasta ${bs(p.respuesta.tope)}. ` : ""}${esc(p.respuesta.nota || "")} <small>${f10(p.respuesta.fecha)} · ${esc(quien(p.respuesta.por))}</small></p>` : ""}`;

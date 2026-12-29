@@ -82,7 +82,7 @@ F.estguardar = () => {
   const x = ultimo && G("estimaciones", ultimo),
     // Una cotización ya emitida sólo la cambia la oficina: para los demás es un cálculo nuevo.
     mio = x && x.estado !== "PROYECTO" && (!x.numero || puede("cotizar")) ? x : null,
-    cp = document.body.classList.contains("encampo");
+    cp = !puede("cotizar"); // quien no cotiza lo envía a la oficina
   return {
     titulo: cp ? "Enviar a la oficina" : "Guardar cálculo",
     boton: cp ? "Enviar" : "Guardar",
@@ -125,7 +125,7 @@ A.estabrir = id => {
   ultimo = id;
   fijarMas(true);
   guardaLocal();
-  location.hash = document.body.classList.contains("encampo") ? "campo-estimar" : "cotizador";
+  location.hash = "cotizador";
   B.pintar();
   scrollTo(0, 0);
 };

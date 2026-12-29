@@ -110,18 +110,11 @@
   grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
   gap: 18px;
 }
-.qrs button:has(img),
-.miqr button {
+.qrs button:has(img) {
   border: 0;
   padding: 0;
   background: none;
   cursor: pointer;
-}
-.miqr {
-  display: flex;
-  gap: 14px;
-  align-items: center;
-  margin: 8px 0;
 }
 .det td {
   padding: 7px 8px 7px 0;
@@ -130,24 +123,6 @@
 .det td + td {
   white-space: nowrap;
   text-align: right;
-}
-.cs.falta {
-  border-color: #f59a23;
-}
-.est3.dos2 {
-  grid-template-columns: 1fr 1fr;
-}
-.dos2 b {
-  display: block;
-  font:
-    700 23px/1.2 "Barlow Semi Condensed",
-    Barlow,
-    sans-serif;
-}
-a.enl {
-  display: grid;
-  place-items: center;
-  text-decoration: none;
 }
 [data-n] {
   position: relative;
@@ -163,12 +138,6 @@ a.enl {
   font-weight: 700;
   text-align: center;
   margin-left: auto;
-}
-.ctab [data-n]::after {
-  position: absolute;
-  top: 5px;
-  left: 54%;
-  margin: 0;
 }
 @media (max-width: 600px) {
   .pago {
